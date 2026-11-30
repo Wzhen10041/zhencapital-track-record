@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-27T15:51:09-05:00",
+ "updated": "2026-11-30T09:38:53-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 14188.57,
+  "account_value": 14139.66,
   "principal": 15850.0,
-  "pnl_usd": -1661.43,
-  "cash": 1955.38,
+  "pnl_usd": -1710.34,
+  "cash": 2114.28,
   "deposits": [
    {
     "date": "2026-10-01",
@@ -24,19 +24,19 @@
   "model": true
  },
  "market": {
-  "breadth50": 0.485,
+  "breadth50": 0.481,
   "spy_above_200": false,
   "size_today": 0.3,
   "gold_on": true
  },
  "stats": {
-  "total_return": -0.0958,
-  "spy_return": -0.06,
+  "total_return": -0.0989,
+  "spy_return": -0.0543,
   "max_drawdown": -0.1517,
   "win_rate": 0.128,
   "closed_trades": 39,
   "open_positions": 13,
-  "invested_pct": 0.862
+  "invested_pct": 0.85
  },
  "equity": [
   {
@@ -223,6 +223,11 @@
    "d": "2026-11-27",
    "r": -0.0958,
    "spy": -0.06
+  },
+  {
+   "d": "2026-11-30",
+   "r": -0.0989,
+   "spy": -0.0543
   }
  ],
  "positions": [
@@ -230,10 +235,10 @@
    "ticker": "ADMA",
    "setup": "A",
    "opened": "2026-11-09",
-   "weight": 0.137,
-   "value_usd": 1946.09,
-   "ret": 0.1089,
-   "stop_dist": 0.1742,
+   "weight": 0.138,
+   "value_usd": 1945.4,
+   "ret": 0.1085,
+   "stop_dist": 0.1739,
    "stage": "initial"
   },
   {
@@ -241,29 +246,29 @@
    "setup": "A",
    "opened": "2026-11-17",
    "weight": 0.042,
-   "value_usd": 590.74,
-   "ret": 0.0717,
-   "stop_dist": 0.0669,
+   "value_usd": 587.29,
+   "ret": 0.0654,
+   "stop_dist": 0.0614,
    "stage": "runner"
   },
   {
    "ticker": "COGT",
    "setup": "S",
    "opened": "2026-11-17",
-   "weight": 0.04,
-   "value_usd": 570.4,
-   "ret": 0.2801,
-   "stop_dist": 0.2188,
+   "weight": 0.041,
+   "value_usd": 584.32,
+   "ret": 0.3113,
+   "stop_dist": 0.2374,
    "stage": "runner"
   },
   {
    "ticker": "VSTS",
    "setup": "S",
    "opened": "2026-11-19",
-   "weight": 0.049,
-   "value_usd": 691.84,
-   "ret": 0.0636,
-   "stop_dist": 0.117,
+   "weight": 0.048,
+   "value_usd": 681.95,
+   "ret": 0.0484,
+   "stop_dist": 0.1042,
    "stage": "initial"
   },
   {
@@ -271,19 +276,19 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.034,
-   "value_usd": 480.06,
-   "ret": 0.27,
-   "stop_dist": 0.2126,
+   "value_usd": 479.15,
+   "ret": 0.2676,
+   "stop_dist": 0.2111,
    "stage": "runner"
   },
   {
    "ticker": "PCOR",
    "setup": "A",
    "opened": "2026-11-20",
-   "weight": 0.059,
-   "value_usd": 830.61,
-   "ret": 0.0445,
-   "stop_dist": 0.0903,
+   "weight": 0.058,
+   "value_usd": 818.73,
+   "ret": 0.0296,
+   "stop_dist": 0.0771,
    "stage": "initial"
   },
   {
@@ -291,9 +296,9 @@
    "setup": "S",
    "opened": "2026-11-20",
    "weight": 0.07,
-   "value_usd": 990.36,
-   "ret": 0.0246,
-   "stop_dist": 0.0474,
+   "value_usd": 984.96,
+   "ret": 0.019,
+   "stop_dist": 0.0422,
    "stage": "initial"
   },
   {
@@ -301,29 +306,29 @@
    "setup": "S",
    "opened": "2026-11-20",
    "weight": 0.063,
-   "value_usd": 897.6,
-   "ret": 0.0241,
-   "stop_dist": 0.0686,
+   "value_usd": 885.72,
+   "ret": 0.0105,
+   "stop_dist": 0.0561,
    "stage": "initial"
   },
   {
    "ticker": "AMLX",
    "setup": "S",
    "opened": "2026-11-23",
-   "weight": 0.042,
-   "value_usd": 600.78,
-   "ret": 0.1578,
-   "stop_dist": 0.2011,
-   "stage": "initial"
+   "weight": 0.032,
+   "value_usd": 445.76,
+   "ret": 0.1659,
+   "stop_dist": 0.1423,
+   "stage": "runner"
   },
   {
    "ticker": "ZBIO",
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.078,
-   "value_usd": 1104.2,
-   "ret": 0.1231,
-   "stop_dist": 0.1473,
+   "value_usd": 1107.4,
+   "ret": 0.1263,
+   "stop_dist": 0.1497,
    "stage": "initial"
   },
   {
@@ -331,9 +336,9 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.041,
-   "value_usd": 575.85,
-   "ret": 0.0291,
-   "stop_dist": 0.0949,
+   "value_usd": 572.99,
+   "ret": 0.024,
+   "stop_dist": 0.0904,
    "stage": "initial"
   },
   {
@@ -341,24 +346,24 @@
    "setup": "S",
    "opened": "2026-11-27",
    "weight": 0.043,
-   "value_usd": 614.11,
-   "ret": -0.0109,
-   "stop_dist": 0.0687,
+   "value_usd": 612.61,
+   "ret": -0.0134,
+   "stop_dist": 0.0664,
    "stage": "initial"
   },
   {
    "ticker": "GLD",
    "setup": "Gold",
    "opened": "",
-   "weight": 0.165,
-   "value_usd": 2340.56,
+   "weight": 0.164,
+   "value_usd": 2319.1,
    "ret": null,
    "stop_dist": null,
    "stage": "idle cash"
   }
  ],
  "holdings": {
-  "cash": 1955.38,
+  "cash": 2114.28,
   "units": 156.924239,
   "principal": 15850.0,
   "spy0": 774.77001953125,
@@ -372,7 +377,7 @@
    "PCOR": 11,
    "REXR": 27,
    "DX": 88,
-   "AMLX": 19,
+   "AMLX": 14,
    "ZBIO": 40,
    "KMX": 11,
    "OKE": 7
@@ -1319,6 +1324,15 @@
    "value_usd": 621,
    "reason": "Shakeout reclaimed its range",
    "result": null
+  },
+  {
+   "time": "Nov 30 09:38",
+   "ticker": "AMLX",
+   "action": "Sell",
+   "size": "1% of account",
+   "value_usd": 159,
+   "reason": "Reached prior high, sold a quarter",
+   "result": 0.1637
   }
  ],
  "lab": {
