@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T12:34:05-05:00",
+ "updated": "2026-12-01T13:33:57-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 14073.51,
+  "account_value": 14023.51,
   "principal": 15850.0,
-  "pnl_usd": -1776.49,
+  "pnl_usd": -1826.49,
   "cash": 4617.21,
   "deposits": [
    {
@@ -24,19 +24,19 @@
   "model": true
  },
  "market": {
-  "breadth50": 0.491,
+  "breadth50": 0.482,
   "spy_above_200": true,
   "size_today": 1.0,
   "gold_on": false
  },
  "stats": {
-  "total_return": -0.1032,
+  "total_return": -0.1064,
   "spy_return": -0.0471,
   "max_drawdown": -0.1517,
   "win_rate": 0.128,
   "closed_trades": 39,
   "open_positions": 12,
-  "invested_pct": 0.672
+  "invested_pct": 0.671
  },
  "equity": [
   {
@@ -231,7 +231,7 @@
   },
   {
    "d": "2026-12-01",
-   "r": -0.1032,
+   "r": -0.1064,
    "spy": -0.0471
   }
  ],
@@ -240,10 +240,10 @@
    "ticker": "ADMA",
    "setup": "A",
    "opened": "2026-11-09",
-   "weight": 0.128,
-   "value_usd": 1800.87,
-   "ret": 0.0262,
-   "stop_dist": 0.1076,
+   "weight": 0.126,
+   "value_usd": 1772.1,
+   "ret": 0.0098,
+   "stop_dist": 0.0932,
    "stage": "initial"
   },
   {
@@ -251,19 +251,19 @@
    "setup": "A",
    "opened": "2026-11-17",
    "weight": 0.041,
-   "value_usd": 578.96,
-   "ret": 0.0503,
-   "stop_dist": 0.0479,
+   "value_usd": 578.28,
+   "ret": 0.0491,
+   "stop_dist": 0.0468,
    "stage": "runner"
   },
   {
    "ticker": "COGT",
    "setup": "S",
    "opened": "2026-11-17",
-   "weight": 0.045,
-   "value_usd": 629.92,
-   "ret": 0.4136,
-   "stop_dist": 0.2926,
+   "weight": 0.044,
+   "value_usd": 623.2,
+   "ret": 0.3986,
+   "stop_dist": 0.285,
    "stage": "runner"
   },
   {
@@ -271,9 +271,9 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.037,
-   "value_usd": 526.32,
-   "ret": 0.0948,
-   "stop_dist": 0.0866,
+   "value_usd": 523.26,
+   "ret": 0.0884,
+   "stop_dist": 0.0812,
    "stage": "runner"
   },
   {
@@ -281,19 +281,19 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.035,
-   "value_usd": 488.6,
-   "ret": 0.2926,
-   "stop_dist": 0.2264,
+   "value_usd": 492.52,
+   "ret": 0.303,
+   "stop_dist": 0.2325,
    "stage": "runner"
   },
   {
    "ticker": "PCOR",
    "setup": "A",
    "opened": "2026-11-20",
-   "weight": 0.061,
-   "value_usd": 858.88,
-   "ret": 0.0801,
-   "stop_dist": 0.1203,
+   "weight": 0.062,
+   "value_usd": 864.16,
+   "ret": 0.0867,
+   "stop_dist": 0.1256,
    "stage": "initial"
   },
   {
@@ -301,9 +301,9 @@
    "setup": "S",
    "opened": "2026-11-20",
    "weight": 0.07,
-   "value_usd": 983.07,
-   "ret": 0.017,
-   "stop_dist": 0.0404,
+   "value_usd": 981.13,
+   "ret": 0.015,
+   "stop_dist": 0.0385,
    "stage": "initial"
   },
   {
@@ -311,29 +311,29 @@
    "setup": "S",
    "opened": "2026-11-20",
    "weight": 0.063,
-   "value_usd": 880.0,
-   "ret": 0.004,
-   "stop_dist": 0.05,
+   "value_usd": 879.56,
+   "ret": 0.0035,
+   "stop_dist": 0.0495,
    "stage": "initial"
   },
   {
    "ticker": "AMLX",
    "setup": "S",
    "opened": "2026-11-23",
-   "weight": 0.031,
-   "value_usd": 440.02,
-   "ret": 0.1509,
-   "stop_dist": 0.1311,
+   "weight": 0.032,
+   "value_usd": 443.38,
+   "ret": 0.1596,
+   "stop_dist": 0.1377,
    "stage": "runner"
   },
   {
    "ticker": "ZBIO",
    "setup": "S",
    "opened": "2026-11-23",
-   "weight": 0.077,
-   "value_usd": 1078.8,
-   "ret": 0.0972,
-   "stop_dist": 0.1272,
+   "weight": 0.076,
+   "value_usd": 1060.2,
+   "ret": 0.0783,
+   "stop_dist": 0.1119,
    "stage": "initial"
   },
   {
@@ -341,9 +341,9 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.04,
-   "value_usd": 559.96,
-   "ret": 0.0007,
-   "stop_dist": 0.0692,
+   "value_usd": 559.08,
+   "ret": -0.0009,
+   "stop_dist": 0.0678,
    "stage": "initial"
   },
   {
@@ -351,9 +351,9 @@
    "setup": "S",
    "opened": "2026-11-27",
    "weight": 0.045,
-   "value_usd": 630.91,
-   "ret": 0.0161,
-   "stop_dist": 0.0935,
+   "value_usd": 629.44,
+   "ret": 0.0138,
+   "stop_dist": 0.0914,
    "stage": "initial"
   }
  ],
