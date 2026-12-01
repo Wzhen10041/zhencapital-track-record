@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-01T14:33:39-05:00",
+ "updated": "2026-12-01T15:51:07-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 14042.33,
+  "account_value": 14052.53,
   "principal": 15850.0,
-  "pnl_usd": -1807.67,
-  "cash": 4617.21,
+  "pnl_usd": -1797.47,
+  "cash": 4855.65,
   "deposits": [
    {
     "date": "2026-10-01",
@@ -24,19 +24,19 @@
   "model": true
  },
  "market": {
-  "breadth50": 0.477,
+  "breadth50": 0.478,
   "spy_above_200": true,
   "size_today": 1.0,
   "gold_on": false
  },
  "stats": {
-  "total_return": -0.1052,
-  "spy_return": -0.0465,
+  "total_return": -0.1045,
+  "spy_return": -0.045,
   "max_drawdown": -0.1517,
   "win_rate": 0.128,
   "closed_trades": 39,
   "open_positions": 12,
-  "invested_pct": 0.671
+  "invested_pct": 0.654
  },
  "equity": [
   {
@@ -231,8 +231,8 @@
   },
   {
    "d": "2026-12-01",
-   "r": -0.1052,
-   "spy": -0.0465
+   "r": -0.1045,
+   "spy": -0.045
   }
  ],
  "positions": [
@@ -241,9 +241,9 @@
    "setup": "A",
    "opened": "2026-11-09",
    "weight": 0.128,
-   "value_usd": 1795.38,
-   "ret": 0.023,
-   "stop_dist": 0.1049,
+   "value_usd": 1794.7,
+   "ret": 0.0226,
+   "stop_dist": 0.1046,
    "stage": "initial"
   },
   {
@@ -251,29 +251,29 @@
    "setup": "A",
    "opened": "2026-11-17",
    "weight": 0.041,
-   "value_usd": 577.16,
-   "ret": 0.0471,
-   "stop_dist": 0.0449,
+   "value_usd": 575.46,
+   "ret": 0.044,
+   "stop_dist": 0.0421,
    "stage": "runner"
   },
   {
    "ticker": "COGT",
    "setup": "S",
    "opened": "2026-11-17",
-   "weight": 0.044,
-   "value_usd": 619.84,
-   "ret": 0.391,
-   "stop_dist": 0.2811,
+   "weight": 0.045,
+   "value_usd": 626.08,
+   "ret": 0.405,
+   "stop_dist": 0.2883,
    "stage": "runner"
   },
   {
    "ticker": "VSTS",
    "setup": "S",
    "opened": "2026-11-19",
-   "weight": 0.037,
-   "value_usd": 526.49,
-   "ret": 0.0951,
-   "stop_dist": 0.0869,
+   "weight": 0.038,
+   "value_usd": 531.08,
+   "ret": 0.1047,
+   "stop_dist": 0.0948,
    "stage": "runner"
   },
   {
@@ -281,39 +281,39 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.035,
-   "value_usd": 493.62,
-   "ret": 0.3059,
-   "stop_dist": 0.2342,
+   "value_usd": 496.79,
+   "ret": 0.3143,
+   "stop_dist": 0.2391,
    "stage": "runner"
   },
   {
    "ticker": "PCOR",
    "setup": "A",
    "opened": "2026-11-20",
-   "weight": 0.062,
-   "value_usd": 866.96,
-   "ret": 0.0903,
-   "stop_dist": 0.1285,
-   "stage": "initial"
+   "weight": 0.045,
+   "value_usd": 636.24,
+   "ret": 0.1002,
+   "stop_dist": 0.091,
+   "stage": "runner"
   },
   {
    "ticker": "REXR",
    "setup": "S",
    "opened": "2026-11-20",
    "weight": 0.07,
-   "value_usd": 979.42,
-   "ret": 0.0133,
-   "stop_dist": 0.0368,
+   "value_usd": 985.36,
+   "ret": 0.0194,
+   "stop_dist": 0.0426,
    "stage": "initial"
   },
   {
    "ticker": "DX",
    "setup": "S",
    "opened": "2026-11-20",
-   "weight": 0.062,
-   "value_usd": 874.72,
-   "ret": -0.002,
-   "stop_dist": 0.0443,
+   "weight": 0.063,
+   "value_usd": 881.32,
+   "ret": 0.0055,
+   "stop_dist": 0.0514,
    "stage": "initial"
   },
   {
@@ -321,19 +321,19 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.032,
-   "value_usd": 444.64,
-   "ret": 0.1629,
-   "stop_dist": 0.1401,
+   "value_usd": 445.62,
+   "ret": 0.1655,
+   "stop_dist": 0.142,
    "stage": "runner"
   },
   {
    "ticker": "ZBIO",
    "setup": "S",
    "opened": "2026-11-23",
-   "weight": 0.075,
-   "value_usd": 1059.6,
-   "ret": 0.0777,
-   "stop_dist": 0.1114,
+   "weight": 0.074,
+   "value_usd": 1033.6,
+   "ret": 0.0513,
+   "stop_dist": 0.089,
    "stage": "initial"
   },
   {
@@ -341,9 +341,9 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.04,
-   "value_usd": 557.59,
-   "ret": -0.0035,
-   "stop_dist": 0.0653,
+   "value_usd": 558.25,
+   "ret": -0.0024,
+   "stop_dist": 0.0664,
    "stage": "initial"
   },
   {
@@ -351,14 +351,14 @@
    "setup": "S",
    "opened": "2026-11-27",
    "weight": 0.045,
-   "value_usd": 629.68,
-   "ret": 0.0141,
-   "stop_dist": 0.0918,
+   "value_usd": 632.38,
+   "ret": 0.0185,
+   "stop_dist": 0.0956,
    "stage": "initial"
   }
  ],
  "holdings": {
-  "cash": 4617.21,
+  "cash": 4855.65,
   "units": 156.924239,
   "principal": 15850.0,
   "spy0": 774.77001953125,
@@ -368,7 +368,7 @@
    "COGT": 16,
    "VSTS": 34,
    "VERA": 14,
-   "PCOR": 11,
+   "PCOR": 8,
    "REXR": 27,
    "DX": 88,
    "AMLX": 14,
@@ -1345,6 +1345,15 @@
    "value_usd": 176,
    "reason": "Reached prior high, sold a quarter",
    "result": 0.0368
+  },
+  {
+   "time": "Dec 1 15:50",
+   "ticker": "PCOR",
+   "action": "Sell",
+   "size": "2% of account",
+   "value_usd": 238,
+   "reason": "Reached prior high, sold a quarter",
+   "result": 0.0995
   }
  ],
  "lab": {
