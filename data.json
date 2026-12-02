@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T10:34:08-05:00",
+ "updated": "2026-12-02T12:34:15-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 14052.1,
+  "account_value": 14141.12,
   "principal": 15850.0,
-  "pnl_usd": -1797.9,
+  "pnl_usd": -1708.88,
   "cash": 4855.65,
   "deposits": [
    {
@@ -24,19 +24,19 @@
   "model": true
  },
  "market": {
-  "breadth50": 0.495,
+  "breadth50": 0.505,
   "spy_above_200": true,
   "size_today": 1.0,
   "gold_on": false
  },
  "stats": {
-  "total_return": -0.1045,
-  "spy_return": -0.0483,
+  "total_return": -0.0989,
+  "spy_return": -0.0447,
   "max_drawdown": -0.1517,
   "win_rate": 0.128,
   "closed_trades": 39,
   "open_positions": 12,
-  "invested_pct": 0.654
+  "invested_pct": 0.657
  },
  "equity": [
   {
@@ -236,8 +236,8 @@
   },
   {
    "d": "2026-12-02",
-   "r": -0.1045,
-   "spy": -0.0483
+   "r": -0.0989,
+   "spy": -0.0447
   }
  ],
  "positions": [
@@ -245,10 +245,10 @@
    "ticker": "ADMA",
    "setup": "A",
    "opened": "2026-11-09",
-   "weight": 0.127,
-   "value_usd": 1789.9,
-   "ret": 0.0199,
-   "stop_dist": 0.1022,
+   "weight": 0.128,
+   "value_usd": 1803.6,
+   "ret": 0.0277,
+   "stop_dist": 0.109,
    "stage": "initial"
   },
   {
@@ -256,9 +256,9 @@
    "setup": "A",
    "opened": "2026-11-17",
    "weight": 0.04,
-   "value_usd": 568.68,
-   "ret": 0.0317,
-   "stop_dist": 0.0307,
+   "value_usd": 570.36,
+   "ret": 0.0347,
+   "stop_dist": 0.0336,
    "stage": "runner"
   },
   {
@@ -266,9 +266,9 @@
    "setup": "S",
    "opened": "2026-11-17",
    "weight": 0.044,
-   "value_usd": 613.44,
-   "ret": 0.3767,
-   "stop_dist": 0.2736,
+   "value_usd": 627.36,
+   "ret": 0.4079,
+   "stop_dist": 0.2897,
    "stage": "runner"
   },
   {
@@ -276,9 +276,9 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.039,
-   "value_usd": 552.84,
-   "ret": 0.1499,
-   "stop_dist": 0.1304,
+   "value_usd": 558.45,
+   "ret": 0.1616,
+   "stop_dist": 0.1391,
    "stage": "runner"
   },
   {
@@ -286,19 +286,19 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.035,
-   "value_usd": 493.1,
-   "ret": 0.3045,
-   "stop_dist": 0.2334,
+   "value_usd": 500.36,
+   "ret": 0.3237,
+   "stop_dist": 0.2445,
    "stage": "runner"
   },
   {
    "ticker": "PCOR",
    "setup": "A",
    "opened": "2026-11-20",
-   "weight": 0.045,
-   "value_usd": 633.92,
-   "ret": 0.0961,
-   "stop_dist": 0.0877,
+   "weight": 0.046,
+   "value_usd": 644.36,
+   "ret": 0.1142,
+   "stop_dist": 0.1025,
    "stage": "runner"
   },
   {
@@ -306,39 +306,39 @@
    "setup": "S",
    "opened": "2026-11-20",
    "weight": 0.07,
-   "value_usd": 982.26,
-   "ret": 0.0162,
-   "stop_dist": 0.0396,
+   "value_usd": 983.88,
+   "ret": 0.0179,
+   "stop_dist": 0.0412,
    "stage": "initial"
   },
   {
    "ticker": "DX",
    "setup": "S",
    "opened": "2026-11-20",
-   "weight": 0.063,
-   "value_usd": 881.32,
-   "ret": 0.0055,
-   "stop_dist": 0.0514,
+   "weight": 0.062,
+   "value_usd": 878.68,
+   "ret": 0.0025,
+   "stop_dist": 0.0486,
    "stage": "initial"
   },
   {
    "ticker": "AMLX",
    "setup": "S",
    "opened": "2026-11-23",
-   "weight": 0.032,
-   "value_usd": 453.11,
-   "ret": 0.1851,
-   "stop_dist": 0.1562,
+   "weight": 0.033,
+   "value_usd": 460.6,
+   "ret": 0.2047,
+   "stop_dist": 0.1699,
    "stage": "runner"
   },
   {
    "ticker": "ZBIO",
    "setup": "S",
    "opened": "2026-11-23",
-   "weight": 0.072,
-   "value_usd": 1017.2,
-   "ret": 0.0346,
-   "stop_dist": 0.0743,
+   "weight": 0.074,
+   "value_usd": 1051.6,
+   "ret": 0.0696,
+   "stop_dist": 0.1046,
    "stage": "initial"
   },
   {
@@ -346,9 +346,9 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.04,
-   "value_usd": 567.88,
-   "ret": 0.0148,
-   "stop_dist": 0.0822,
+   "value_usd": 561.66,
+   "ret": 0.0037,
+   "stop_dist": 0.0721,
    "stage": "initial"
   },
   {
@@ -356,9 +356,9 @@
    "setup": "S",
    "opened": "2026-11-27",
    "weight": 0.046,
-   "value_usd": 642.8,
-   "ret": 0.0353,
-   "stop_dist": 0.1103,
+   "value_usd": 644.56,
+   "ret": 0.0381,
+   "stop_dist": 0.1127,
    "stage": "initial"
   }
  ],
@@ -1370,7 +1370,7 @@
     "name": "Morning re-scan",
     "tag": "Swing \u00b7 paper",
     "desc": "The live breakout setup, scanned again at 10:00 and bought then instead of at the close.",
-    "ret": -0.094,
+    "ret": -0.0916,
     "trades": 30,
     "win_rate": 0.1,
     "open": 6,
@@ -1522,6 +1522,10 @@
      {
       "d": "2026-12-01",
       "r": -0.094
+     },
+     {
+      "d": "2026-12-02",
+      "r": -0.0916
      }
     ]
    },
