@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T15:51:02-05:00",
+ "updated": "2026-12-03T09:38:28-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 14115.24,
+  "account_value": 14018.2,
   "principal": 15850.0,
-  "pnl_usd": -1734.76,
+  "pnl_usd": -1831.8,
   "cash": 4855.65,
   "deposits": [
    {
@@ -24,19 +24,19 @@
   "model": true
  },
  "market": {
-  "breadth50": 0.496,
+  "breadth50": 0.469,
   "spy_above_200": true,
   "size_today": 1.0,
   "gold_on": false
  },
  "stats": {
-  "total_return": -0.1005,
-  "spy_return": -0.0448,
+  "total_return": -0.1067,
+  "spy_return": -0.0519,
   "max_drawdown": -0.1517,
   "win_rate": 0.128,
   "closed_trades": 39,
   "open_positions": 12,
-  "invested_pct": 0.656
+  "invested_pct": 0.654
  },
  "equity": [
   {
@@ -238,6 +238,11 @@
    "d": "2026-12-02",
    "r": -0.1005,
    "spy": -0.0448
+  },
+  {
+   "d": "2026-12-03",
+   "r": -0.1067,
+   "spy": -0.0519
   }
  ],
  "positions": [
@@ -245,30 +250,30 @@
    "ticker": "ADMA",
    "setup": "A",
    "opened": "2026-11-09",
-   "weight": 0.129,
-   "value_usd": 1824.84,
-   "ret": 0.0398,
-   "stop_dist": 0.1194,
+   "weight": 0.13,
+   "value_usd": 1818.67,
+   "ret": 0.0363,
+   "stop_dist": 0.1164,
    "stage": "initial"
   },
   {
    "ticker": "VMC",
    "setup": "A",
    "opened": "2026-11-17",
-   "weight": 0.04,
-   "value_usd": 570.86,
-   "ret": 0.0356,
-   "stop_dist": 0.0344,
+   "weight": 0.041,
+   "value_usd": 572.42,
+   "ret": 0.0385,
+   "stop_dist": 0.037,
    "stage": "runner"
   },
   {
    "ticker": "COGT",
    "setup": "S",
    "opened": "2026-11-17",
-   "weight": 0.045,
-   "value_usd": 630.72,
-   "ret": 0.4154,
-   "stop_dist": 0.2935,
+   "weight": 0.044,
+   "value_usd": 617.6,
+   "ret": 0.386,
+   "stop_dist": 0.2785,
    "stage": "runner"
   },
   {
@@ -276,9 +281,9 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.039,
-   "value_usd": 550.46,
-   "ret": 0.145,
-   "stop_dist": 0.1266,
+   "value_usd": 542.13,
+   "ret": 0.1277,
+   "stop_dist": 0.1132,
    "stage": "runner"
   },
   {
@@ -286,49 +291,49 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.036,
-   "value_usd": 513.87,
-   "ret": 0.3594,
-   "stop_dist": 0.2644,
+   "value_usd": 504.0,
+   "ret": 0.3333,
+   "stop_dist": 0.25,
    "stage": "runner"
   },
   {
    "ticker": "PCOR",
    "setup": "A",
    "opened": "2026-11-20",
-   "weight": 0.046,
-   "value_usd": 646.0,
-   "ret": 0.117,
-   "stop_dist": 0.1048,
+   "weight": 0.045,
+   "value_usd": 633.0,
+   "ret": 0.0945,
+   "stop_dist": 0.0864,
    "stage": "runner"
   },
   {
    "ticker": "REXR",
    "setup": "S",
    "opened": "2026-11-20",
-   "weight": 0.069,
-   "value_usd": 979.97,
-   "ret": 0.0138,
-   "stop_dist": 0.0373,
+   "weight": 0.07,
+   "value_usd": 979.02,
+   "ret": 0.0128,
+   "stop_dist": 0.0364,
    "stage": "initial"
   },
   {
    "ticker": "DX",
    "setup": "S",
    "opened": "2026-11-20",
-   "weight": 0.062,
-   "value_usd": 873.4,
-   "ret": -0.0035,
-   "stop_dist": 0.0428,
+   "weight": 0.061,
+   "value_usd": 861.08,
+   "ret": -0.0176,
+   "stop_dist": 0.0291,
    "stage": "initial"
   },
   {
    "ticker": "AMLX",
    "setup": "S",
    "opened": "2026-11-23",
-   "weight": 0.033,
-   "value_usd": 464.8,
-   "ret": 0.2157,
-   "stop_dist": 0.1774,
+   "weight": 0.032,
+   "value_usd": 453.53,
+   "ret": 0.1862,
+   "stop_dist": 0.157,
    "stage": "runner"
   },
   {
@@ -336,9 +341,9 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.072,
-   "value_usd": 1010.0,
-   "ret": 0.0273,
-   "stop_dist": 0.0677,
+   "value_usd": 1003.2,
+   "ret": 0.0203,
+   "stop_dist": 0.0614,
    "stage": "initial"
   },
   {
@@ -346,9 +351,9 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.039,
-   "value_usd": 554.56,
-   "ret": -0.0089,
-   "stop_dist": 0.0602,
+   "value_usd": 540.79,
+   "ret": -0.0336,
+   "stop_dist": 0.0363,
    "stage": "initial"
   },
   {
@@ -356,9 +361,9 @@
    "setup": "S",
    "opened": "2026-11-27",
    "weight": 0.045,
-   "value_usd": 640.12,
-   "ret": 0.0309,
-   "stop_dist": 0.1066,
+   "value_usd": 637.11,
+   "ret": 0.0261,
+   "stop_dist": 0.1023,
    "stage": "initial"
   }
  ],
