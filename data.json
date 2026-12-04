@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T15:50:57-05:00",
+ "updated": "2026-12-04T09:38:31-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 14093.24,
+  "account_value": 14145.17,
   "principal": 15850.0,
-  "pnl_usd": -1756.76,
+  "pnl_usd": -1704.83,
   "cash": 4855.65,
   "deposits": [
    {
@@ -24,19 +24,19 @@
   "model": true
  },
  "market": {
-  "breadth50": 0.501,
+  "breadth50": 0.504,
   "spy_above_200": true,
   "size_today": 1.0,
   "gold_on": false
  },
  "stats": {
-  "total_return": -0.1019,
-  "spy_return": -0.0473,
+  "total_return": -0.0986,
+  "spy_return": -0.0514,
   "max_drawdown": -0.1517,
   "win_rate": 0.128,
   "closed_trades": 39,
   "open_positions": 12,
-  "invested_pct": 0.655
+  "invested_pct": 0.657
  },
  "equity": [
   {
@@ -243,6 +243,11 @@
    "d": "2026-12-03",
    "r": -0.1019,
    "spy": -0.0473
+  },
+  {
+   "d": "2026-12-04",
+   "r": -0.0986,
+   "spy": -0.0514
   }
  ],
  "positions": [
@@ -251,9 +256,9 @@
    "setup": "A",
    "opened": "2026-11-09",
    "weight": 0.128,
-   "value_usd": 1798.81,
-   "ret": 0.025,
-   "stop_dist": 0.1066,
+   "value_usd": 1812.51,
+   "ret": 0.0328,
+   "stop_dist": 0.1134,
    "stage": "initial"
   },
   {
@@ -261,19 +266,19 @@
    "setup": "A",
    "opened": "2026-11-17",
    "weight": 0.041,
-   "value_usd": 582.25,
-   "ret": 0.0563,
-   "stop_dist": 0.0533,
+   "value_usd": 586.12,
+   "ret": 0.0633,
+   "stop_dist": 0.0595,
    "stage": "runner"
   },
   {
    "ticker": "COGT",
    "setup": "S",
    "opened": "2026-11-17",
-   "weight": 0.044,
-   "value_usd": 623.2,
-   "ret": 0.3986,
-   "stop_dist": 0.285,
+   "weight": 0.045,
+   "value_usd": 629.72,
+   "ret": 0.4132,
+   "stop_dist": 0.2924,
    "stage": "runner"
   },
   {
@@ -281,9 +286,9 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.039,
-   "value_usd": 546.04,
-   "ret": 0.1358,
-   "stop_dist": 0.1196,
+   "value_usd": 556.07,
+   "ret": 0.1566,
+   "stop_dist": 0.1354,
    "stage": "runner"
   },
   {
@@ -291,9 +296,9 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.036,
-   "value_usd": 510.02,
-   "ret": 0.3493,
-   "stop_dist": 0.2589,
+   "value_usd": 510.9,
+   "ret": 0.3516,
+   "stop_dist": 0.2601,
    "stage": "runner"
   },
   {
@@ -301,9 +306,9 @@
    "setup": "A",
    "opened": "2026-11-20",
    "weight": 0.046,
-   "value_usd": 644.72,
-   "ret": 0.1148,
-   "stop_dist": 0.103,
+   "value_usd": 657.52,
+   "ret": 0.1369,
+   "stop_dist": 0.1205,
    "stage": "runner"
   },
   {
@@ -311,9 +316,9 @@
    "setup": "S",
    "opened": "2026-11-20",
    "weight": 0.07,
-   "value_usd": 985.1,
-   "ret": 0.0191,
-   "stop_dist": 0.0423,
+   "value_usd": 987.39,
+   "ret": 0.0215,
+   "stop_dist": 0.0446,
    "stage": "initial"
   },
   {
@@ -321,9 +326,9 @@
    "setup": "S",
    "opened": "2026-11-20",
    "weight": 0.062,
-   "value_usd": 868.56,
-   "ret": -0.009,
-   "stop_dist": 0.0375,
+   "value_usd": 874.28,
+   "ret": -0.0025,
+   "stop_dist": 0.0438,
    "stage": "initial"
   },
   {
@@ -331,19 +336,19 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.033,
-   "value_usd": 463.4,
-   "ret": 0.212,
-   "stop_dist": 0.1749,
+   "value_usd": 462.56,
+   "ret": 0.2098,
+   "stop_dist": 0.1734,
    "stage": "runner"
   },
   {
    "ticker": "ZBIO",
    "setup": "S",
    "opened": "2026-11-23",
-   "weight": 0.073,
-   "value_usd": 1027.8,
-   "ret": 0.0454,
-   "stop_dist": 0.0839,
+   "weight": 0.072,
+   "value_usd": 1022.0,
+   "ret": 0.0395,
+   "stop_dist": 0.0787,
    "stage": "initial"
   },
   {
@@ -351,9 +356,9 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.039,
-   "value_usd": 553.63,
-   "ret": -0.0106,
-   "stop_dist": 0.0586,
+   "value_usd": 553.94,
+   "ret": -0.0101,
+   "stop_dist": 0.0591,
    "stage": "initial"
   },
   {
@@ -361,9 +366,9 @@
    "setup": "S",
    "opened": "2026-11-27",
    "weight": 0.045,
-   "value_usd": 634.06,
-   "ret": 0.0212,
-   "stop_dist": 0.098,
+   "value_usd": 636.51,
+   "ret": 0.0251,
+   "stop_dist": 0.1015,
    "stage": "initial"
   }
  ],
