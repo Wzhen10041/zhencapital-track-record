@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T13:33:44-05:00",
+ "updated": "2026-12-07T14:33:43-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 13911.42,
+  "account_value": 13887.02,
   "principal": 15850.0,
-  "pnl_usd": -1938.58,
+  "pnl_usd": -1962.98,
   "cash": 345.82,
   "deposits": [
    {
@@ -24,14 +24,14 @@
   "model": true
  },
  "market": {
-  "breadth50": 0.47,
+  "breadth50": 0.46,
   "spy_above_200": false,
   "size_today": 0.3,
   "gold_on": true
  },
  "stats": {
-  "total_return": -0.1135,
-  "spy_return": -0.0692,
+  "total_return": -0.115,
+  "spy_return": -0.0708,
   "max_drawdown": -0.1517,
   "win_rate": 0.128,
   "closed_trades": 39,
@@ -251,8 +251,8 @@
   },
   {
    "d": "2026-12-07",
-   "r": -0.1135,
-   "spy": -0.0692
+   "r": -0.115,
+   "spy": -0.0708
   }
  ],
  "positions": [
@@ -261,9 +261,9 @@
    "setup": "A",
    "opened": "2026-11-09",
    "weight": 0.128,
-   "value_usd": 1778.94,
-   "ret": 0.0137,
-   "stop_dist": 0.0966,
+   "value_usd": 1780.31,
+   "ret": 0.0144,
+   "stop_dist": 0.0973,
    "stage": "initial"
   },
   {
@@ -271,9 +271,9 @@
    "setup": "A",
    "opened": "2026-11-17",
    "weight": 0.041,
-   "value_usd": 568.28,
-   "ret": 0.0309,
-   "stop_dist": 0.03,
+   "value_usd": 567.95,
+   "ret": 0.0304,
+   "stop_dist": 0.0295,
    "stage": "runner"
   },
   {
@@ -281,9 +281,9 @@
    "setup": "S",
    "opened": "2026-11-17",
    "weight": 0.044,
-   "value_usd": 617.12,
-   "ret": 0.3849,
-   "stop_dist": 0.2779,
+   "value_usd": 615.36,
+   "ret": 0.381,
+   "stop_dist": 0.2759,
    "stage": "runner"
   },
   {
@@ -291,9 +291,9 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.04,
-   "value_usd": 553.01,
-   "ret": 0.1503,
-   "stop_dist": 0.1306,
+   "value_usd": 550.46,
+   "ret": 0.145,
+   "stop_dist": 0.1266,
    "stage": "runner"
   },
   {
@@ -301,9 +301,9 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.032,
-   "value_usd": 448.07,
-   "ret": 0.1854,
-   "stop_dist": 0.1564,
+   "value_usd": 450.94,
+   "ret": 0.193,
+   "stop_dist": 0.1618,
    "stage": "runner"
   },
   {
@@ -311,9 +311,9 @@
    "setup": "A",
    "opened": "2026-11-20",
    "weight": 0.046,
-   "value_usd": 639.28,
-   "ret": 0.1054,
-   "stop_dist": 0.0954,
+   "value_usd": 637.04,
+   "ret": 0.1015,
+   "stop_dist": 0.0922,
    "stage": "runner"
   },
   {
@@ -321,9 +321,9 @@
    "setup": "S",
    "opened": "2026-11-20",
    "weight": 0.071,
-   "value_usd": 991.03,
-   "ret": 0.0253,
-   "stop_dist": 0.0481,
+   "value_usd": 985.23,
+   "ret": 0.0193,
+   "stop_dist": 0.0425,
    "stage": "initial"
   },
   {
@@ -331,7 +331,7 @@
    "setup": "S",
    "opened": "2026-11-20",
    "weight": 0.062,
-   "value_usd": 859.72,
+   "value_usd": 859.76,
    "ret": -0.0191,
    "stop_dist": 0.0276,
    "stage": "initial"
@@ -341,9 +341,9 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.032,
-   "value_usd": 442.82,
-   "ret": 0.1582,
-   "stop_dist": 0.1366,
+   "value_usd": 442.68,
+   "ret": 0.1578,
+   "stop_dist": 0.1363,
    "stage": "runner"
   },
   {
@@ -351,9 +351,9 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.071,
-   "value_usd": 994.4,
-   "ret": 0.0114,
-   "stop_dist": 0.0531,
+   "value_usd": 979.4,
+   "ret": -0.0039,
+   "stop_dist": 0.0386,
    "stage": "initial"
   },
   {
@@ -361,9 +361,9 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.039,
-   "value_usd": 546.26,
-   "ret": -0.0238,
-   "stop_dist": 0.0459,
+   "value_usd": 545.05,
+   "ret": -0.0259,
+   "stop_dist": 0.0438,
    "stage": "initial"
   },
   {
@@ -371,17 +371,17 @@
    "setup": "S",
    "opened": "2026-11-27",
    "weight": 0.046,
-   "value_usd": 645.82,
-   "ret": 0.0401,
-   "stop_dist": 0.1145,
+   "value_usd": 643.58,
+   "ret": 0.0365,
+   "stop_dist": 0.1114,
    "stage": "initial"
   },
   {
    "ticker": "GLD",
    "setup": "Gold",
    "opened": "",
-   "weight": 0.322,
-   "value_usd": 4480.84,
+   "weight": 0.323,
+   "value_usd": 4483.44,
    "ret": null,
    "stop_dist": null,
    "stage": "idle cash"
