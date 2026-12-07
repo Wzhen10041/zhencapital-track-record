@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T09:38:41-05:00",
+ "updated": "2026-12-07T10:34:11-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 13963.44,
+  "account_value": 13977.44,
   "principal": 15850.0,
-  "pnl_usd": -1886.56,
+  "pnl_usd": -1872.56,
   "cash": 345.82,
   "deposits": [
    {
@@ -24,14 +24,14 @@
   "model": true
  },
  "market": {
-  "breadth50": 0.495,
+  "breadth50": 0.48,
   "spy_above_200": false,
   "size_today": 0.3,
   "gold_on": true
  },
  "stats": {
-  "total_return": -0.1102,
-  "spy_return": -0.067,
+  "total_return": -0.1093,
+  "spy_return": -0.0661,
   "max_drawdown": -0.1517,
   "win_rate": 0.128,
   "closed_trades": 39,
@@ -251,8 +251,8 @@
   },
   {
    "d": "2026-12-07",
-   "r": -0.1102,
-   "spy": -0.067
+   "r": -0.1093,
+   "spy": -0.0661
   }
  ],
  "positions": [
@@ -260,20 +260,20 @@
    "ticker": "ADMA",
    "setup": "A",
    "opened": "2026-11-09",
-   "weight": 0.126,
-   "value_usd": 1754.97,
-   "ret": 0.0,
-   "stop_dist": 0.0843,
+   "weight": 0.127,
+   "value_usd": 1772.78,
+   "ret": 0.0101,
+   "stop_dist": 0.0935,
    "stage": "initial"
   },
   {
    "ticker": "VMC",
    "setup": "A",
    "opened": "2026-11-17",
-   "weight": 0.042,
-   "value_usd": 580.2,
-   "ret": 0.0526,
-   "stop_dist": 0.0499,
+   "weight": 0.041,
+   "value_usd": 572.64,
+   "ret": 0.0389,
+   "stop_dist": 0.0374,
    "stage": "runner"
   },
   {
@@ -281,9 +281,9 @@
    "setup": "S",
    "opened": "2026-11-17",
    "weight": 0.045,
-   "value_usd": 626.56,
-   "ret": 0.4061,
-   "stop_dist": 0.2888,
+   "value_usd": 625.76,
+   "ret": 0.4043,
+   "stop_dist": 0.2879,
    "stage": "runner"
   },
   {
@@ -291,19 +291,19 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.04,
-   "value_usd": 562.56,
-   "ret": 0.1702,
-   "stop_dist": 0.1454,
+   "value_usd": 559.71,
+   "ret": 0.1642,
+   "stop_dist": 0.1411,
    "stage": "runner"
   },
   {
    "ticker": "VERA",
    "setup": "S",
    "opened": "2026-11-19",
-   "weight": 0.032,
-   "value_usd": 448.56,
-   "ret": 0.1867,
-   "stop_dist": 0.1573,
+   "weight": 0.031,
+   "value_usd": 435.68,
+   "ret": 0.1526,
+   "stop_dist": 0.1324,
    "stage": "runner"
   },
   {
@@ -311,9 +311,9 @@
    "setup": "A",
    "opened": "2026-11-20",
    "weight": 0.047,
-   "value_usd": 658.8,
-   "ret": 0.1392,
-   "stop_dist": 0.1222,
+   "value_usd": 657.2,
+   "ret": 0.1364,
+   "stop_dist": 0.12,
    "stage": "runner"
   },
   {
@@ -321,9 +321,9 @@
    "setup": "S",
    "opened": "2026-11-20",
    "weight": 0.071,
-   "value_usd": 996.57,
-   "ret": 0.031,
-   "stop_dist": 0.0534,
+   "value_usd": 995.08,
+   "ret": 0.0295,
+   "stop_dist": 0.052,
    "stage": "initial"
   },
   {
@@ -331,9 +331,9 @@
    "setup": "S",
    "opened": "2026-11-20",
    "weight": 0.062,
-   "value_usd": 866.47,
-   "ret": -0.0114,
-   "stop_dist": 0.0352,
+   "value_usd": 861.96,
+   "ret": -0.0166,
+   "stop_dist": 0.0301,
    "stage": "initial"
   },
   {
@@ -341,9 +341,9 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.032,
-   "value_usd": 442.96,
-   "ret": 0.1585,
-   "stop_dist": 0.1369,
+   "value_usd": 446.04,
+   "ret": 0.1666,
+   "stop_dist": 0.1428,
    "stage": "runner"
   },
   {
@@ -351,9 +351,9 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.072,
-   "value_usd": 1007.2,
-   "ret": 0.0244,
-   "stop_dist": 0.0651,
+   "value_usd": 1011.6,
+   "ret": 0.0289,
+   "stop_dist": 0.0692,
    "stage": "initial"
   },
   {
@@ -361,9 +361,9 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.039,
-   "value_usd": 538.45,
-   "ret": -0.0377,
-   "stop_dist": 0.0321,
+   "value_usd": 547.86,
+   "ret": -0.0209,
+   "stop_dist": 0.0487,
    "stage": "initial"
   },
   {
@@ -371,17 +371,17 @@
    "setup": "S",
    "opened": "2026-11-27",
    "weight": 0.047,
-   "value_usd": 652.54,
-   "ret": 0.051,
-   "stop_dist": 0.1236,
+   "value_usd": 650.3,
+   "ret": 0.0474,
+   "stop_dist": 0.1206,
    "stage": "initial"
   },
   {
    "ticker": "GLD",
    "setup": "Gold",
    "opened": "",
-   "weight": 0.321,
-   "value_usd": 4481.78,
+   "weight": 0.322,
+   "value_usd": 4495.01,
    "ret": null,
    "stop_dist": null,
    "stage": "idle cash"
@@ -1577,11 +1577,11 @@
     "name": "Opening range breakout",
     "tag": "Intraday \u00b7 paper",
     "desc": "Stocks gapping up on heavy volume, bought on a break of the first 5 minute high, flat by 15:50.",
-    "ret": -0.1576,
-    "trades": 146,
-    "win_rate": 0.404,
+    "ret": -0.1589,
+    "trades": 150,
+    "win_rate": 0.407,
     "open": 0,
-    "avg_spread": 0.00494,
+    "avg_spread": 0.00488,
     "curve": [
      {
       "d": "2026-10-02",
@@ -1750,6 +1750,10 @@
      {
       "d": "2026-12-03",
       "r": -0.1576
+     },
+     {
+      "d": "2026-12-04",
+      "r": -0.1589
      }
     ]
    }
