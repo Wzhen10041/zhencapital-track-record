@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T14:33:43-05:00",
+ "updated": "2026-12-07T15:51:30-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 13887.02,
+  "account_value": 13905.18,
   "principal": 15850.0,
-  "pnl_usd": -1962.98,
-  "cash": 345.82,
+  "pnl_usd": -1944.82,
+  "cash": 1814.15,
   "deposits": [
    {
     "date": "2026-10-01",
@@ -30,13 +30,13 @@
   "gold_on": true
  },
  "stats": {
-  "total_return": -0.115,
-  "spy_return": -0.0708,
+  "total_return": -0.1139,
+  "spy_return": -0.07,
   "max_drawdown": -0.1517,
-  "win_rate": 0.128,
-  "closed_trades": 39,
+  "win_rate": 0.146,
+  "closed_trades": 41,
   "open_positions": 13,
-  "invested_pct": 0.975
+  "invested_pct": 0.87
  },
  "equity": [
   {
@@ -251,8 +251,8 @@
   },
   {
    "d": "2026-12-07",
-   "r": -0.115,
-   "spy": -0.0708
+   "r": -0.1139,
+   "spy": -0.07
   }
  ],
  "positions": [
@@ -260,30 +260,20 @@
    "ticker": "ADMA",
    "setup": "A",
    "opened": "2026-11-09",
-   "weight": 0.128,
-   "value_usd": 1780.31,
-   "ret": 0.0144,
-   "stop_dist": 0.0973,
+   "weight": 0.129,
+   "value_usd": 1789.63,
+   "ret": 0.0198,
+   "stop_dist": 0.102,
    "stage": "initial"
-  },
-  {
-   "ticker": "VMC",
-   "setup": "A",
-   "opened": "2026-11-17",
-   "weight": 0.041,
-   "value_usd": 567.95,
-   "ret": 0.0304,
-   "stop_dist": 0.0295,
-   "stage": "runner"
   },
   {
    "ticker": "COGT",
    "setup": "S",
    "opened": "2026-11-17",
    "weight": 0.044,
-   "value_usd": 615.36,
-   "ret": 0.381,
-   "stop_dist": 0.2759,
+   "value_usd": 613.12,
+   "ret": 0.3759,
+   "stop_dist": 0.2732,
    "stage": "runner"
   },
   {
@@ -291,9 +281,9 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.04,
-   "value_usd": 550.46,
-   "ret": 0.145,
-   "stop_dist": 0.1266,
+   "value_usd": 549.87,
+   "ret": 0.1437,
+   "stop_dist": 0.1257,
    "stage": "runner"
   },
   {
@@ -301,9 +291,9 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.032,
-   "value_usd": 450.94,
-   "ret": 0.193,
-   "stop_dist": 0.1618,
+   "value_usd": 446.95,
+   "ret": 0.1824,
+   "stop_dist": 0.1543,
    "stage": "runner"
   },
   {
@@ -311,9 +301,9 @@
    "setup": "A",
    "opened": "2026-11-20",
    "weight": 0.046,
-   "value_usd": 637.04,
-   "ret": 0.1015,
-   "stop_dist": 0.0922,
+   "value_usd": 635.76,
+   "ret": 0.0993,
+   "stop_dist": 0.0903,
    "stage": "runner"
   },
   {
@@ -321,19 +311,9 @@
    "setup": "S",
    "opened": "2026-11-20",
    "weight": 0.071,
-   "value_usd": 985.23,
-   "ret": 0.0193,
-   "stop_dist": 0.0425,
-   "stage": "initial"
-  },
-  {
-   "ticker": "DX",
-   "setup": "S",
-   "opened": "2026-11-20",
-   "weight": 0.062,
-   "value_usd": 859.76,
-   "ret": -0.0191,
-   "stop_dist": 0.0276,
+   "value_usd": 992.11,
+   "ret": 0.0264,
+   "stop_dist": 0.0491,
    "stage": "initial"
   },
   {
@@ -341,9 +321,9 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.032,
-   "value_usd": 442.68,
-   "ret": 0.1578,
-   "stop_dist": 0.1363,
+   "value_usd": 441.63,
+   "ret": 0.1551,
+   "stop_dist": 0.1343,
    "stage": "runner"
   },
   {
@@ -351,9 +331,9 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.071,
-   "value_usd": 979.4,
-   "ret": -0.0039,
-   "stop_dist": 0.0386,
+   "value_usd": 986.8,
+   "ret": 0.0037,
+   "stop_dist": 0.0458,
    "stage": "initial"
   },
   {
@@ -361,9 +341,9 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.039,
-   "value_usd": 545.05,
-   "ret": -0.0259,
-   "stop_dist": 0.0438,
+   "value_usd": 546.81,
+   "ret": -0.0228,
+   "stop_dist": 0.0469,
    "stage": "initial"
   },
   {
@@ -371,55 +351,75 @@
    "setup": "S",
    "opened": "2026-11-27",
    "weight": 0.046,
-   "value_usd": 643.58,
-   "ret": 0.0365,
-   "stop_dist": 0.1114,
+   "value_usd": 641.27,
+   "ret": 0.0328,
+   "stop_dist": 0.1082,
+   "stage": "initial"
+  },
+  {
+   "ticker": "NWL",
+   "setup": "A",
+   "opened": "2026-12-07",
+   "weight": 0.075,
+   "value_usd": 1037.48,
+   "ret": -0.0023,
+   "stop_dist": 0.0314,
+   "stage": "initial"
+  },
+  {
+   "ticker": "STNG",
+   "setup": "S",
+   "opened": "2026-12-07",
+   "weight": 0.046,
+   "value_usd": 641.76,
+   "ret": -0.0005,
+   "stop_dist": 0.0588,
    "stage": "initial"
   },
   {
    "ticker": "GLD",
    "setup": "Gold",
    "opened": "",
-   "weight": 0.323,
-   "value_usd": 4483.44,
+   "weight": 0.199,
+   "value_usd": 2767.84,
    "ret": null,
    "stop_dist": null,
    "stage": "idle cash"
   }
  ],
  "holdings": {
-  "cash": 345.82,
+  "cash": 1814.15,
   "units": 156.924239,
   "principal": 15850.0,
   "spy0": 774.77001953125,
   "shares": {
    "ADMA": 137,
-   "VMC": 2,
    "COGT": 16,
    "VSTS": 34,
    "VERA": 14,
    "PCOR": 8,
    "REXR": 27,
-   "DX": 88,
    "AMLX": 14,
    "ZBIO": 40,
    "KMX": 11,
    "OKE": 7,
-   "GLD": 13
+   "GLD": 8,
+   "NWL": 159,
+   "STNG": 8
   },
   "entries": {
    "ADMA": 12.81,
-   "VMC": 275.61,
    "COGT": 27.85,
    "VSTS": 14.14,
    "VERA": 27.0,
    "PCOR": 72.29,
    "REXR": 35.8,
-   "DX": 9.96,
    "AMLX": 27.31,
    "ZBIO": 24.58,
    "KMX": 50.87,
-   "OKE": 88.7
+   "OKE": 88.7,
+   "NWL": 6.54,
+   "STNG": 80.26
   }
  },
  "trades": [
@@ -1393,6 +1393,51 @@
    "size": "32% of account",
    "value_usd": 4510,
    "reason": "Idle cash into gold while S&P 500 is below its 200 day line",
+   "result": null
+  },
+  {
+   "time": "Dec 7 15:50",
+   "ticker": "VMC",
+   "action": "Sell",
+   "size": "4% of account",
+   "value_usd": 565,
+   "reason": "Closed below 20 day average",
+   "result": 0.0251
+  },
+  {
+   "time": "Dec 7 15:50",
+   "ticker": "DX",
+   "action": "Sell",
+   "size": "6% of account",
+   "value_usd": 855,
+   "reason": "No progress in 10 days",
+   "result": -0.0241
+  },
+  {
+   "time": "Dec 7 15:50",
+   "ticker": "GLD",
+   "action": "Sell",
+   "size": "12% of account",
+   "value_usd": 1730,
+   "reason": "Idle cash into gold while S&P 500 is below its 200 day line",
+   "result": null
+  },
+  {
+   "time": "Dec 7 15:50",
+   "ticker": "NWL",
+   "action": "Buy",
+   "size": "7% of account",
+   "value_usd": 1040,
+   "reason": "Breakout held its pullback",
+   "result": null
+  },
+  {
+   "time": "Dec 7 15:50",
+   "ticker": "STNG",
+   "action": "Buy",
+   "size": "5% of account",
+   "value_usd": 642,
+   "reason": "Shakeout reclaimed its range",
    "result": null
   }
  ],
