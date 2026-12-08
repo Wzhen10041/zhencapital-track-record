@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T11:33:23-05:00",
+ "updated": "2026-12-08T12:33:43-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 13726.85,
+  "account_value": 13726.68,
   "principal": 15850.0,
-  "pnl_usd": -2123.15,
-  "cash": 2234.79,
+  "pnl_usd": -2123.32,
+  "cash": 3239.67,
   "deposits": [
    {
     "date": "2026-10-01",
@@ -24,19 +24,19 @@
   "model": true
  },
  "market": {
-  "breadth50": 0.437,
+  "breadth50": 0.439,
   "spy_above_200": false,
   "size_today": 0.3,
   "gold_on": true
  },
  "stats": {
   "total_return": -0.1253,
-  "spy_return": -0.0709,
+  "spy_return": -0.068,
   "max_drawdown": -0.1517,
-  "win_rate": 0.143,
-  "closed_trades": 42,
-  "open_positions": 12,
-  "invested_pct": 0.837
+  "win_rate": 0.14,
+  "closed_trades": 43,
+  "open_positions": 11,
+  "invested_pct": 0.764
  },
  "equity": [
   {
@@ -257,7 +257,8 @@
   {
    "d": "2026-12-08",
    "r": -0.1253,
-   "spy": -0.0709
+   "spy": -0.068,
+   "live": true
   }
  ],
  "positions": [
@@ -276,9 +277,9 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.041,
-   "value_usd": 556.75,
-   "ret": 0.1581,
-   "stop_dist": 0.1365,
+   "value_usd": 559.64,
+   "ret": 0.1641,
+   "stop_dist": 0.1409,
    "stage": "runner"
   },
   {
@@ -286,9 +287,9 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.031,
-   "value_usd": 426.72,
-   "ret": 0.1289,
-   "stop_dist": 0.1142,
+   "value_usd": 423.92,
+   "ret": 0.1215,
+   "stop_dist": 0.1083,
    "stage": "runner"
   },
   {
@@ -296,9 +297,9 @@
    "setup": "A",
    "opened": "2026-11-20",
    "weight": 0.046,
-   "value_usd": 633.96,
-   "ret": 0.0962,
-   "stop_dist": 0.0878,
+   "value_usd": 632.92,
+   "ret": 0.0944,
+   "stop_dist": 0.0863,
    "stage": "runner"
   },
   {
@@ -306,29 +307,29 @@
    "setup": "S",
    "opened": "2026-11-20",
    "weight": 0.072,
-   "value_usd": 984.69,
-   "ret": 0.0187,
-   "stop_dist": 0.042,
+   "value_usd": 982.26,
+   "ret": 0.0162,
+   "stop_dist": 0.0396,
    "stage": "initial"
   },
   {
    "ticker": "AMLX",
    "setup": "S",
    "opened": "2026-11-23",
-   "weight": 0.032,
-   "value_usd": 433.16,
-   "ret": 0.1329,
-   "stop_dist": 0.1173,
+   "weight": 0.031,
+   "value_usd": 431.62,
+   "ret": 0.1289,
+   "stop_dist": 0.1142,
    "stage": "runner"
   },
   {
    "ticker": "ZBIO",
    "setup": "S",
    "opened": "2026-11-23",
-   "weight": 0.075,
-   "value_usd": 1027.6,
-   "ret": 0.0452,
-   "stop_dist": 0.0837,
+   "weight": 0.076,
+   "value_usd": 1037.6,
+   "ret": 0.0553,
+   "stop_dist": 0.0925,
    "stage": "initial"
   },
   {
@@ -336,9 +337,9 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.041,
-   "value_usd": 562.21,
-   "ret": 0.0047,
-   "stop_dist": 0.073,
+   "value_usd": 563.91,
+   "ret": 0.0078,
+   "stop_dist": 0.0758,
    "stage": "initial"
   },
   {
@@ -346,19 +347,9 @@
    "setup": "S",
    "opened": "2026-11-27",
    "weight": 0.047,
-   "value_usd": 645.12,
-   "ret": 0.039,
-   "stop_dist": 0.1135,
-   "stage": "initial"
-  },
-  {
-   "ticker": "NWL",
-   "setup": "A",
-   "opened": "2026-12-07",
-   "weight": 0.074,
-   "value_usd": 1013.62,
-   "ret": -0.0252,
-   "stop_dist": 0.0086,
+   "value_usd": 646.8,
+   "ret": 0.0417,
+   "stop_dist": 0.1158,
    "stage": "initial"
   },
   {
@@ -366,9 +357,9 @@
    "setup": "S",
    "opened": "2026-12-07",
    "weight": 0.047,
-   "value_usd": 649.32,
-   "ret": 0.0113,
-   "stop_dist": 0.0698,
+   "value_usd": 651.68,
+   "ret": 0.015,
+   "stop_dist": 0.0732,
    "stage": "initial"
   },
   {
@@ -376,14 +367,14 @@
    "setup": "Gold",
    "opened": "",
    "weight": 0.202,
-   "value_usd": 2769.68,
+   "value_usd": 2767.44,
    "ret": null,
    "stop_dist": null,
    "stage": "idle cash"
   }
  ],
  "holdings": {
-  "cash": 2234.79,
+  "cash": 3239.67,
   "units": 156.924239,
   "principal": 15850.0,
   "spy0": 774.77001953125,
@@ -398,7 +389,6 @@
    "KMX": 11,
    "OKE": 7,
    "GLD": 8,
-   "NWL": 159,
    "STNG": 8
   },
   "entries": {
@@ -411,7 +401,6 @@
    "ZBIO": 24.58,
    "KMX": 50.87,
    "OKE": 88.7,
-   "NWL": 6.54,
    "STNG": 80.26
   }
  },
@@ -1441,6 +1430,15 @@
    "value_usd": 421,
    "reason": "Stop hit",
    "result": -0.056
+  },
+  {
+   "time": "Dec 8 11:45",
+   "ticker": "NWL",
+   "action": "Sell",
+   "size": "7% of account",
+   "value_usd": 1005,
+   "reason": "Stop hit",
+   "result": -0.0336
   }
  ],
  "lab": {
