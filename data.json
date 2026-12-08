@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T14:33:53-05:00",
+ "updated": "2026-12-08T15:51:34-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 13715.3,
+  "account_value": 13719.49,
   "principal": 15850.0,
-  "pnl_usd": -2134.7,
-  "cash": 3239.67,
+  "pnl_usd": -2130.51,
+  "cash": 831.3,
   "deposits": [
    {
     "date": "2026-10-01",
@@ -24,19 +24,19 @@
   "model": true
  },
  "market": {
-  "breadth50": 0.455,
+  "breadth50": 0.456,
   "spy_above_200": false,
   "size_today": 0.3,
   "gold_on": true
  },
  "stats": {
-  "total_return": -0.126,
-  "spy_return": -0.0656,
+  "total_return": -0.1257,
+  "spy_return": -0.0648,
   "max_drawdown": -0.1517,
-  "win_rate": 0.14,
-  "closed_trades": 43,
-  "open_positions": 11,
-  "invested_pct": 0.764
+  "win_rate": 0.136,
+  "closed_trades": 44,
+  "open_positions": 13,
+  "invested_pct": 0.939
  },
  "equity": [
   {
@@ -256,9 +256,8 @@
   },
   {
    "d": "2026-12-08",
-   "r": -0.126,
-   "spy": -0.0656,
-   "live": true
+   "r": -0.1257,
+   "spy": -0.0648
   }
  ],
  "positions": [
@@ -267,29 +266,29 @@
    "setup": "A",
    "opened": "2026-11-09",
    "weight": 0.131,
-   "value_usd": 1792.65,
-   "ret": 0.0215,
-   "stop_dist": 0.1036,
+   "value_usd": 1794.54,
+   "ret": 0.0225,
+   "stop_dist": 0.1045,
    "stage": "initial"
   },
   {
    "ticker": "VSTS",
    "setup": "S",
    "opened": "2026-11-19",
-   "weight": 0.041,
-   "value_usd": 559.64,
-   "ret": 0.1641,
-   "stop_dist": 0.1409,
+   "weight": 0.04,
+   "value_usd": 552.84,
+   "ret": 0.1499,
+   "stop_dist": 0.1304,
    "stage": "runner"
   },
   {
    "ticker": "VERA",
    "setup": "S",
    "opened": "2026-11-19",
-   "weight": 0.031,
-   "value_usd": 425.67,
-   "ret": 0.1261,
-   "stop_dist": 0.112,
+   "weight": 0.032,
+   "value_usd": 433.37,
+   "ret": 0.1465,
+   "stop_dist": 0.1278,
    "stage": "runner"
   },
   {
@@ -297,19 +296,19 @@
    "setup": "A",
    "opened": "2026-11-20",
    "weight": 0.046,
-   "value_usd": 634.32,
-   "ret": 0.0968,
-   "stop_dist": 0.0883,
+   "value_usd": 634.08,
+   "ret": 0.0964,
+   "stop_dist": 0.0879,
    "stage": "runner"
   },
   {
    "ticker": "REXR",
    "setup": "S",
    "opened": "2026-11-20",
-   "weight": 0.072,
-   "value_usd": 981.18,
-   "ret": 0.0151,
-   "stop_dist": 0.0385,
+   "weight": 0.071,
+   "value_usd": 978.48,
+   "ret": 0.0123,
+   "stop_dist": 0.0359,
    "stage": "initial"
   },
   {
@@ -317,9 +316,9 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.031,
-   "value_usd": 427.7,
-   "ret": 0.1186,
-   "stop_dist": 0.1061,
+   "value_usd": 422.59,
+   "ret": 0.1053,
+   "stop_dist": 0.0952,
    "stage": "runner"
   },
   {
@@ -327,19 +326,9 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.075,
-   "value_usd": 1022.6,
-   "ret": 0.0401,
-   "stop_dist": 0.0792,
-   "stage": "initial"
-  },
-  {
-   "ticker": "KMX",
-   "setup": "S",
-   "opened": "2026-11-23",
-   "weight": 0.041,
-   "value_usd": 561.0,
-   "ret": 0.0026,
-   "stop_dist": 0.071,
+   "value_usd": 1033.8,
+   "ret": 0.0515,
+   "stop_dist": 0.0892,
    "stage": "initial"
   },
   {
@@ -347,9 +336,9 @@
    "setup": "S",
    "opened": "2026-11-27",
    "weight": 0.048,
-   "value_usd": 653.59,
-   "ret": 0.0526,
-   "stop_dist": 0.125,
+   "value_usd": 657.05,
+   "ret": 0.0582,
+   "stop_dist": 0.1296,
    "stage": "initial"
   },
   {
@@ -357,24 +346,54 @@
    "setup": "S",
    "opened": "2026-12-07",
    "weight": 0.048,
-   "value_usd": 654.96,
-   "ret": 0.0201,
-   "stop_dist": 0.0778,
+   "value_usd": 657.92,
+   "ret": 0.0247,
+   "stop_dist": 0.082,
+   "stage": "initial"
+  },
+  {
+   "ticker": "MLKN",
+   "setup": "S",
+   "opened": "2026-12-08",
+   "weight": 0.073,
+   "value_usd": 996.28,
+   "ret": -0.0008,
+   "stop_dist": 0.0407,
+   "stage": "initial"
+  },
+  {
+   "ticker": "MTN",
+   "setup": "S",
+   "opened": "2026-12-08",
+   "weight": 0.05,
+   "value_usd": 689.35,
+   "ret": 0.0007,
+   "stop_dist": 0.0522,
+   "stage": "initial"
+  },
+  {
+   "ticker": "PINS",
+   "setup": "A",
+   "opened": "2026-12-08",
+   "weight": 0.043,
+   "value_usd": 589.13,
+   "ret": 0.0012,
+   "stop_dist": 0.0692,
    "stage": "initial"
   },
   {
    "ticker": "GLD",
    "setup": "Gold",
    "opened": "",
-   "weight": 0.201,
-   "value_usd": 2762.32,
+   "weight": 0.251,
+   "value_usd": 3448.75,
    "ret": null,
    "stop_dist": null,
    "stage": "idle cash"
   }
  ],
  "holdings": {
-  "cash": 3239.67,
+  "cash": 831.3,
   "units": 156.924239,
   "principal": 15850.0,
   "spy0": 774.77001953125,
@@ -386,10 +405,12 @@
    "REXR": 27,
    "AMLX": 14,
    "ZBIO": 40,
-   "KMX": 11,
    "OKE": 7,
-   "GLD": 8,
-   "STNG": 8
+   "GLD": 10,
+   "STNG": 8,
+   "MLKN": 51,
+   "MTN": 5,
+   "PINS": 29
   },
   "entries": {
    "ADMA": 12.81,
@@ -399,9 +420,11 @@
    "REXR": 35.8,
    "AMLX": 27.31,
    "ZBIO": 24.58,
-   "KMX": 50.87,
    "OKE": 88.7,
-   "STNG": 80.26
+   "STNG": 80.26,
+   "MLKN": 19.55,
+   "MTN": 137.77,
+   "PINS": 20.29
   }
  },
  "trades": [
@@ -1439,6 +1462,51 @@
    "value_usd": 1005,
    "reason": "Stop hit",
    "result": -0.0336
+  },
+  {
+   "time": "Dec 8 15:50",
+   "ticker": "KMX",
+   "action": "Sell",
+   "size": "4% of account",
+   "value_usd": 556,
+   "reason": "No progress in 10 days",
+   "result": -0.0069
+  },
+  {
+   "time": "Dec 8 15:50",
+   "ticker": "GLD",
+   "action": "Buy",
+   "size": "5% of account",
+   "value_usd": 690,
+   "reason": "Idle cash into gold while S&P 500 is below its 200 day line",
+   "result": null
+  },
+  {
+   "time": "Dec 8 15:50",
+   "ticker": "MLKN",
+   "action": "Buy",
+   "size": "7% of account",
+   "value_usd": 997,
+   "reason": "Shakeout reclaimed its range",
+   "result": null
+  },
+  {
+   "time": "Dec 8 15:50",
+   "ticker": "MTN",
+   "action": "Buy",
+   "size": "5% of account",
+   "value_usd": 689,
+   "reason": "Shakeout reclaimed its range",
+   "result": null
+  },
+  {
+   "time": "Dec 8 15:50",
+   "ticker": "PINS",
+   "action": "Buy",
+   "size": "4% of account",
+   "value_usd": 588,
+   "reason": "Breakout held its pullback",
+   "result": null
   }
  ],
  "lab": {
