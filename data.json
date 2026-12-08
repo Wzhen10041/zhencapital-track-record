@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T15:51:30-05:00",
+ "updated": "2026-12-08T09:38:16-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 13905.18,
+  "account_value": 13745.8,
   "principal": 15850.0,
-  "pnl_usd": -1944.82,
-  "cash": 1814.15,
+  "pnl_usd": -2104.2,
+  "cash": 2234.79,
   "deposits": [
    {
     "date": "2026-10-01",
@@ -24,19 +24,19 @@
   "model": true
  },
  "market": {
-  "breadth50": 0.46,
+  "breadth50": 0.455,
   "spy_above_200": false,
   "size_today": 0.3,
   "gold_on": true
  },
  "stats": {
-  "total_return": -0.1139,
-  "spy_return": -0.07,
+  "total_return": -0.124,
+  "spy_return": -0.0653,
   "max_drawdown": -0.1517,
-  "win_rate": 0.146,
-  "closed_trades": 41,
-  "open_positions": 13,
-  "invested_pct": 0.87
+  "win_rate": 0.143,
+  "closed_trades": 42,
+  "open_positions": 12,
+  "invested_pct": 0.837
  },
  "equity": [
   {
@@ -253,6 +253,11 @@
    "d": "2026-12-07",
    "r": -0.1139,
    "spy": -0.07
+  },
+  {
+   "d": "2026-12-08",
+   "r": -0.124,
+   "spy": -0.0653
   }
  ],
  "positions": [
@@ -261,29 +266,19 @@
    "setup": "A",
    "opened": "2026-11-09",
    "weight": 0.129,
-   "value_usd": 1789.63,
-   "ret": 0.0198,
-   "stop_dist": 0.102,
+   "value_usd": 1779.63,
+   "ret": 0.0141,
+   "stop_dist": 0.097,
    "stage": "initial"
-  },
-  {
-   "ticker": "COGT",
-   "setup": "S",
-   "opened": "2026-11-17",
-   "weight": 0.044,
-   "value_usd": 613.12,
-   "ret": 0.3759,
-   "stop_dist": 0.2732,
-   "stage": "runner"
   },
   {
    "ticker": "VSTS",
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.04,
-   "value_usd": 549.87,
-   "ret": 0.1437,
-   "stop_dist": 0.1257,
+   "value_usd": 548.25,
+   "ret": 0.1404,
+   "stop_dist": 0.1231,
    "stage": "runner"
   },
   {
@@ -291,9 +286,9 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.032,
-   "value_usd": 446.95,
-   "ret": 0.1824,
-   "stop_dist": 0.1543,
+   "value_usd": 434.0,
+   "ret": 0.1481,
+   "stop_dist": 0.129,
    "stage": "runner"
   },
   {
@@ -301,19 +296,19 @@
    "setup": "A",
    "opened": "2026-11-20",
    "weight": 0.046,
-   "value_usd": 635.76,
-   "ret": 0.0993,
-   "stop_dist": 0.0903,
+   "value_usd": 637.04,
+   "ret": 0.1015,
+   "stop_dist": 0.0922,
    "stage": "runner"
   },
   {
    "ticker": "REXR",
    "setup": "S",
    "opened": "2026-11-20",
-   "weight": 0.071,
-   "value_usd": 992.11,
-   "ret": 0.0264,
-   "stop_dist": 0.0491,
+   "weight": 0.072,
+   "value_usd": 987.39,
+   "ret": 0.0215,
+   "stop_dist": 0.0446,
    "stage": "initial"
   },
   {
@@ -321,39 +316,39 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.032,
-   "value_usd": 441.63,
-   "ret": 0.1551,
-   "stop_dist": 0.1343,
+   "value_usd": 434.98,
+   "ret": 0.1377,
+   "stop_dist": 0.121,
    "stage": "runner"
   },
   {
    "ticker": "ZBIO",
    "setup": "S",
    "opened": "2026-11-23",
-   "weight": 0.071,
-   "value_usd": 986.8,
-   "ret": 0.0037,
-   "stop_dist": 0.0458,
+   "weight": 0.075,
+   "value_usd": 1028.0,
+   "ret": 0.0456,
+   "stop_dist": 0.084,
    "stage": "initial"
   },
   {
    "ticker": "KMX",
    "setup": "S",
    "opened": "2026-11-23",
-   "weight": 0.039,
-   "value_usd": 546.81,
-   "ret": -0.0228,
-   "stop_dist": 0.0469,
+   "weight": 0.04,
+   "value_usd": 554.29,
+   "ret": -0.0094,
+   "stop_dist": 0.0597,
    "stage": "initial"
   },
   {
    "ticker": "OKE",
    "setup": "S",
    "opened": "2026-11-27",
-   "weight": 0.046,
-   "value_usd": 641.27,
-   "ret": 0.0328,
-   "stop_dist": 0.1082,
+   "weight": 0.047,
+   "value_usd": 646.07,
+   "ret": 0.0405,
+   "stop_dist": 0.1148,
    "stage": "initial"
   },
   {
@@ -361,40 +356,39 @@
    "setup": "A",
    "opened": "2026-12-07",
    "weight": 0.075,
-   "value_usd": 1037.48,
-   "ret": -0.0023,
-   "stop_dist": 0.0314,
+   "value_usd": 1035.88,
+   "ret": -0.0038,
+   "stop_dist": 0.0299,
    "stage": "initial"
   },
   {
    "ticker": "STNG",
    "setup": "S",
    "opened": "2026-12-07",
-   "weight": 0.046,
-   "value_usd": 641.76,
-   "ret": -0.0005,
-   "stop_dist": 0.0588,
+   "weight": 0.047,
+   "value_usd": 644.72,
+   "ret": 0.0041,
+   "stop_dist": 0.0632,
    "stage": "initial"
   },
   {
    "ticker": "GLD",
    "setup": "Gold",
    "opened": "",
-   "weight": 0.199,
-   "value_usd": 2767.84,
+   "weight": 0.202,
+   "value_usd": 2780.76,
    "ret": null,
    "stop_dist": null,
    "stage": "idle cash"
   }
  ],
  "holdings": {
-  "cash": 1814.15,
+  "cash": 2234.79,
   "units": 156.924239,
   "principal": 15850.0,
   "spy0": 774.77001953125,
   "shares": {
    "ADMA": 137,
-   "COGT": 16,
    "VSTS": 34,
    "VERA": 14,
    "PCOR": 8,
@@ -409,7 +403,6 @@
   },
   "entries": {
    "ADMA": 12.81,
-   "COGT": 27.85,
    "VSTS": 14.14,
    "VERA": 27.0,
    "PCOR": 72.29,
@@ -1439,6 +1432,15 @@
    "value_usd": 642,
    "reason": "Shakeout reclaimed its range",
    "result": null
+  },
+  {
+   "time": "Dec 8 09:30",
+   "ticker": "COGT",
+   "action": "Sell",
+   "size": "3% of account",
+   "value_usd": 421,
+   "reason": "Stop hit",
+   "result": -0.056
   }
  ],
  "lab": {
