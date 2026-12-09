@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-09T12:33:44-05:00",
+ "updated": "2026-12-09T15:51:40-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 13764.66,
+  "account_value": 13783.42,
   "principal": 15850.0,
-  "pnl_usd": -2085.34,
-  "cash": 831.3,
+  "pnl_usd": -2066.58,
+  "cash": 1019.26,
   "deposits": [
    {
     "date": "2026-10-01",
@@ -24,19 +24,19 @@
   "model": true
  },
  "market": {
-  "breadth50": 0.458,
+  "breadth50": 0.438,
   "spy_above_200": false,
   "size_today": 0.3,
   "gold_on": true
  },
  "stats": {
-  "total_return": -0.1228,
-  "spy_return": -0.067,
+  "total_return": -0.1217,
+  "spy_return": -0.0693,
   "max_drawdown": -0.1517,
-  "win_rate": 0.136,
-  "closed_trades": 44,
+  "win_rate": 0.156,
+  "closed_trades": 45,
   "open_positions": 13,
-  "invested_pct": 0.94
+  "invested_pct": 0.926
  },
  "equity": [
   {
@@ -261,8 +261,8 @@
   },
   {
    "d": "2026-12-09",
-   "r": -0.1228,
-   "spy": -0.067
+   "r": -0.1217,
+   "spy": -0.0693
   }
  ],
  "positions": [
@@ -270,10 +270,10 @@
    "ticker": "ADMA",
    "setup": "A",
    "opened": "2026-11-09",
-   "weight": 0.13,
-   "value_usd": 1792.65,
-   "ret": 0.0215,
-   "stop_dist": 0.1036,
+   "weight": 0.128,
+   "value_usd": 1770.04,
+   "ret": 0.0086,
+   "stop_dist": 0.0921,
    "stage": "initial"
   },
   {
@@ -281,19 +281,9 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.04,
-   "value_usd": 546.04,
-   "ret": 0.1358,
-   "stop_dist": 0.1196,
-   "stage": "runner"
-  },
-  {
-   "ticker": "VERA",
-   "setup": "S",
-   "opened": "2026-11-19",
-   "weight": 0.031,
-   "value_usd": 429.24,
-   "ret": 0.1356,
-   "stop_dist": 0.1194,
+   "value_usd": 550.8,
+   "ret": 0.1457,
+   "stop_dist": 0.1272,
    "stage": "runner"
   },
   {
@@ -301,19 +291,19 @@
    "setup": "A",
    "opened": "2026-11-20",
    "weight": 0.046,
-   "value_usd": 636.32,
-   "ret": 0.1003,
-   "stop_dist": 0.0911,
+   "value_usd": 635.6,
+   "ret": 0.099,
+   "stop_dist": 0.0901,
    "stage": "runner"
   },
   {
    "ticker": "REXR",
    "setup": "S",
    "opened": "2026-11-20",
-   "weight": 0.071,
-   "value_usd": 971.73,
-   "ret": 0.0053,
-   "stop_dist": 0.0292,
+   "weight": 0.07,
+   "value_usd": 970.11,
+   "ret": 0.0036,
+   "stop_dist": 0.0276,
    "stage": "initial"
   },
   {
@@ -321,29 +311,29 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.032,
-   "value_usd": 444.22,
-   "ret": 0.1618,
-   "stop_dist": 0.1393,
+   "value_usd": 443.8,
+   "ret": 0.1607,
+   "stop_dist": 0.1385,
    "stage": "runner"
   },
   {
    "ticker": "ZBIO",
    "setup": "S",
    "opened": "2026-11-23",
-   "weight": 0.078,
-   "value_usd": 1071.2,
-   "ret": 0.0895,
-   "stop_dist": 0.121,
+   "weight": 0.079,
+   "value_usd": 1089.8,
+   "ret": 0.1084,
+   "stop_dist": 0.136,
    "stage": "initial"
   },
   {
    "ticker": "OKE",
    "setup": "S",
    "opened": "2026-11-27",
-   "weight": 0.048,
-   "value_usd": 655.9,
-   "ret": 0.0564,
-   "stop_dist": 0.1281,
+   "weight": 0.047,
+   "value_usd": 650.97,
+   "ret": 0.0484,
+   "stop_dist": 0.1215,
    "stage": "initial"
   },
   {
@@ -351,9 +341,9 @@
    "setup": "S",
    "opened": "2026-12-07",
    "weight": 0.048,
-   "value_usd": 666.56,
-   "ret": 0.0381,
-   "stop_dist": 0.0939,
+   "value_usd": 658.56,
+   "ret": 0.0257,
+   "stop_dist": 0.0828,
    "stage": "initial"
   },
   {
@@ -361,9 +351,9 @@
    "setup": "S",
    "opened": "2026-12-08",
    "weight": 0.072,
-   "value_usd": 997.05,
-   "ret": 0.0,
-   "stop_dist": 0.0414,
+   "value_usd": 987.87,
+   "ret": -0.0092,
+   "stop_dist": 0.0325,
    "stage": "initial"
   },
   {
@@ -371,9 +361,9 @@
    "setup": "S",
    "opened": "2026-12-08",
    "weight": 0.049,
-   "value_usd": 678.02,
-   "ret": -0.0157,
-   "stop_dist": 0.0363,
+   "value_usd": 681.68,
+   "ret": -0.0104,
+   "stop_dist": 0.0415,
    "stage": "initial"
   },
   {
@@ -381,46 +371,55 @@
    "setup": "A",
    "opened": "2026-12-08",
    "weight": 0.042,
-   "value_usd": 579.13,
-   "ret": -0.0158,
-   "stop_dist": 0.0531,
+   "value_usd": 578.26,
+   "ret": -0.0172,
+   "stop_dist": 0.0517,
+   "stage": "initial"
+  },
+  {
+   "ticker": "KSS",
+   "setup": "A",
+   "opened": "2026-12-09",
+   "weight": 0.068,
+   "value_usd": 939.32,
+   "ret": -0.0006,
+   "stop_dist": 0.0438,
    "stage": "initial"
   },
   {
    "ticker": "GLD",
    "setup": "Gold",
    "opened": "",
-   "weight": 0.252,
-   "value_usd": 3465.3,
+   "weight": 0.204,
+   "value_usd": 2807.36,
    "ret": null,
    "stop_dist": null,
    "stage": "idle cash"
   }
  ],
  "holdings": {
-  "cash": 831.3,
+  "cash": 1019.26,
   "units": 156.924239,
   "principal": 15850.0,
   "spy0": 774.77001953125,
   "shares": {
    "ADMA": 137,
    "VSTS": 34,
-   "VERA": 14,
    "PCOR": 8,
    "REXR": 27,
    "AMLX": 14,
    "ZBIO": 40,
    "OKE": 7,
-   "GLD": 10,
+   "GLD": 8,
    "STNG": 8,
    "MLKN": 51,
    "MTN": 5,
-   "PINS": 29
+   "PINS": 29,
+   "KSS": 39
   },
   "entries": {
    "ADMA": 12.81,
    "VSTS": 14.14,
-   "VERA": 27.0,
    "PCOR": 72.29,
    "REXR": 35.8,
    "AMLX": 27.31,
@@ -429,7 +428,8 @@
    "STNG": 80.26,
    "MLKN": 19.55,
    "MTN": 137.77,
-   "PINS": 20.29
+   "PINS": 20.29,
+   "KSS": 24.1
   }
  },
  "trades": [
@@ -1510,6 +1510,33 @@
    "action": "Buy",
    "size": "4% of account",
    "value_usd": 588,
+   "reason": "Breakout held its pullback",
+   "result": null
+  },
+  {
+   "time": "Dec 9 15:50",
+   "ticker": "VERA",
+   "action": "Sell",
+   "size": "3% of account",
+   "value_usd": 426,
+   "reason": "Closed below 20 day average",
+   "result": 0.127
+  },
+  {
+   "time": "Dec 9 15:50",
+   "ticker": "GLD",
+   "action": "Sell",
+   "size": "5% of account",
+   "value_usd": 702,
+   "reason": "Idle cash into gold while S&P 500 is below its 200 day line",
+   "result": null
+  },
+  {
+   "time": "Dec 9 15:50",
+   "ticker": "KSS",
+   "action": "Buy",
+   "size": "7% of account",
+   "value_usd": 940,
    "reason": "Breakout held its pullback",
    "result": null
   }
