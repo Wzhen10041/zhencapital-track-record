@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T10:34:20-05:00",
+ "updated": "2026-12-10T11:33:42-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 13497.09,
+  "account_value": 13462.54,
   "principal": 15850.0,
-  "pnl_usd": -2352.91,
+  "pnl_usd": -2387.46,
   "cash": 1975.0,
   "deposits": [
    {
@@ -24,19 +24,19 @@
   "model": true
  },
  "market": {
-  "breadth50": 0.379,
+  "breadth50": 0.376,
   "spy_above_200": false,
   "size_today": 0.3,
   "gold_on": true
  },
  "stats": {
-  "total_return": -0.1399,
-  "spy_return": -0.0796,
+  "total_return": -0.1421,
+  "spy_return": -0.0817,
   "max_drawdown": -0.1517,
   "win_rate": 0.152,
   "closed_trades": 46,
   "open_positions": 12,
-  "invested_pct": 0.854
+  "invested_pct": 0.853
  },
  "equity": [
   {
@@ -266,8 +266,8 @@
   },
   {
    "d": "2026-12-10",
-   "r": -0.1399,
-   "spy": -0.0796
+   "r": -0.1421,
+   "spy": -0.0817
   }
  ],
  "positions": [
@@ -275,20 +275,20 @@
    "ticker": "ADMA",
    "setup": "A",
    "opened": "2026-11-09",
-   "weight": 0.128,
-   "value_usd": 1722.09,
-   "ret": -0.0187,
-   "stop_dist": 0.0668,
+   "weight": 0.127,
+   "value_usd": 1712.5,
+   "ret": -0.0242,
+   "stop_dist": 0.0616,
    "stage": "initial"
   },
   {
    "ticker": "VSTS",
    "setup": "S",
    "opened": "2026-11-19",
-   "weight": 0.04,
-   "value_usd": 539.24,
-   "ret": 0.1216,
-   "stop_dist": 0.1084,
+   "weight": 0.041,
+   "value_usd": 546.21,
+   "ret": 0.1361,
+   "stop_dist": 0.1198,
    "stage": "runner"
   },
   {
@@ -296,9 +296,9 @@
    "setup": "A",
    "opened": "2026-11-20",
    "weight": 0.046,
-   "value_usd": 622.64,
-   "ret": 0.0766,
-   "stop_dist": 0.0712,
+   "value_usd": 624.64,
+   "ret": 0.0801,
+   "stop_dist": 0.0742,
    "stage": "runner"
   },
   {
@@ -306,9 +306,9 @@
    "setup": "S",
    "opened": "2026-11-20",
    "weight": 0.071,
-   "value_usd": 954.31,
-   "ret": -0.0127,
-   "stop_dist": 0.0115,
+   "value_usd": 953.1,
+   "ret": -0.014,
+   "stop_dist": 0.0102,
    "stage": "initial"
   },
   {
@@ -316,19 +316,19 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.032,
-   "value_usd": 436.8,
-   "ret": 0.1424,
-   "stop_dist": 0.1247,
+   "value_usd": 430.36,
+   "ret": 0.1256,
+   "stop_dist": 0.1116,
    "stage": "runner"
   },
   {
    "ticker": "ZBIO",
    "setup": "S",
    "opened": "2026-11-23",
-   "weight": 0.077,
-   "value_usd": 1046.0,
-   "ret": 0.0639,
-   "stop_dist": 0.0998,
+   "weight": 0.075,
+   "value_usd": 1014.8,
+   "ret": 0.0321,
+   "stop_dist": 0.0721,
    "stage": "initial"
   },
   {
@@ -336,9 +336,9 @@
    "setup": "S",
    "opened": "2026-11-27",
    "weight": 0.048,
-   "value_usd": 648.83,
-   "ret": 0.045,
-   "stop_dist": 0.1186,
+   "value_usd": 645.61,
+   "ret": 0.0398,
+   "stop_dist": 0.1142,
    "stage": "initial"
   },
   {
@@ -346,9 +346,9 @@
    "setup": "S",
    "opened": "2026-12-07",
    "weight": 0.048,
-   "value_usd": 650.8,
-   "ret": 0.0136,
-   "stop_dist": 0.0719,
+   "value_usd": 651.16,
+   "ret": 0.0141,
+   "stop_dist": 0.0724,
    "stage": "initial"
   },
   {
@@ -356,29 +356,29 @@
    "setup": "S",
    "opened": "2026-12-08",
    "weight": 0.051,
-   "value_usd": 690.33,
-   "ret": 0.0021,
-   "stop_dist": 0.0535,
+   "value_usd": 688.4,
+   "ret": -0.0007,
+   "stop_dist": 0.0508,
    "stage": "initial"
   },
   {
    "ticker": "PINS",
    "setup": "A",
    "opened": "2026-12-08",
-   "weight": 0.043,
-   "value_usd": 574.2,
-   "ret": -0.0241,
-   "stop_dist": 0.0449,
+   "weight": 0.042,
+   "value_usd": 570.14,
+   "ret": -0.031,
+   "stop_dist": 0.0381,
    "stage": "initial"
   },
   {
    "ticker": "KSS",
    "setup": "A",
    "opened": "2026-12-09",
-   "weight": 0.067,
-   "value_usd": 902.85,
-   "ret": -0.0394,
-   "stop_dist": 0.0052,
+   "weight": 0.068,
+   "value_usd": 911.82,
+   "ret": -0.0299,
+   "stop_dist": 0.015,
    "stage": "initial"
   },
   {
@@ -386,7 +386,7 @@
    "setup": "Gold",
    "opened": "",
    "weight": 0.203,
-   "value_usd": 2734.0,
+   "value_usd": 2738.8,
    "ret": null,
    "stop_dist": null,
    "stage": "idle cash"
