@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T10:33:48-05:00",
+ "updated": "2026-12-11T11:33:29-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 13283.44,
+  "account_value": 13321.29,
   "principal": 15850.0,
-  "pnl_usd": -2566.56,
+  "pnl_usd": -2528.71,
   "cash": 360.23,
   "deposits": [
    {
@@ -24,15 +24,15 @@
   "model": true
  },
  "market": {
-  "breadth50": 0.374,
+  "breadth50": 0.379,
   "spy_above_200": false,
   "size_today": 0.3,
   "gold_on": true
  },
  "stats": {
-  "total_return": -0.1535,
-  "spy_return": -0.0874,
-  "max_drawdown": -0.1519,
+  "total_return": -0.1511,
+  "spy_return": -0.0822,
+  "max_drawdown": -0.1517,
   "win_rate": 0.146,
   "closed_trades": 48,
   "open_positions": 12,
@@ -271,8 +271,8 @@
   },
   {
    "d": "2026-12-11",
-   "r": -0.1535,
-   "spy": -0.0874
+   "r": -0.1511,
+   "spy": -0.0822
   }
  ],
  "positions": [
@@ -280,10 +280,10 @@
    "ticker": "ADMA",
    "setup": "A",
    "opened": "2026-11-09",
-   "weight": 0.128,
-   "value_usd": 1703.6,
-   "ret": -0.0293,
-   "stop_dist": 0.0567,
+   "weight": 0.129,
+   "value_usd": 1724.83,
+   "ret": -0.0172,
+   "stop_dist": 0.0683,
    "stage": "initial"
   },
   {
@@ -291,9 +291,9 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.041,
-   "value_usd": 547.74,
-   "ret": 0.1393,
-   "stop_dist": 0.1223,
+   "value_usd": 551.21,
+   "ret": 0.1465,
+   "stop_dist": 0.1278,
    "stage": "runner"
   },
   {
@@ -301,9 +301,9 @@
    "setup": "A",
    "opened": "2026-11-20",
    "weight": 0.046,
-   "value_usd": 607.12,
-   "ret": 0.0498,
-   "stop_dist": 0.0474,
+   "value_usd": 613.2,
+   "ret": 0.0603,
+   "stop_dist": 0.0569,
    "stage": "runner"
   },
   {
@@ -311,19 +311,19 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.032,
-   "value_usd": 421.54,
-   "ret": 0.1025,
-   "stop_dist": 0.093,
+   "value_usd": 423.85,
+   "ret": 0.1086,
+   "stop_dist": 0.0979,
    "stage": "runner"
   },
   {
    "ticker": "ZBIO",
    "setup": "S",
    "opened": "2026-11-23",
-   "weight": 0.073,
-   "value_usd": 969.2,
-   "ret": -0.0142,
-   "stop_dist": 0.0285,
+   "weight": 0.072,
+   "value_usd": 959.2,
+   "ret": -0.0244,
+   "stop_dist": 0.0183,
    "stage": "initial"
   },
   {
@@ -331,9 +331,9 @@
    "setup": "S",
    "opened": "2026-11-27",
    "weight": 0.046,
-   "value_usd": 614.18,
-   "ret": -0.0108,
-   "stop_dist": 0.0688,
+   "value_usd": 618.38,
+   "ret": -0.0041,
+   "stop_dist": 0.0752,
    "stage": "initial"
   },
   {
@@ -341,9 +341,9 @@
    "setup": "S",
    "opened": "2026-12-07",
    "weight": 0.047,
-   "value_usd": 619.92,
-   "ret": -0.0345,
-   "stop_dist": 0.0257,
+   "value_usd": 621.6,
+   "ret": -0.0319,
+   "stop_dist": 0.0283,
    "stage": "initial"
   },
   {
@@ -351,19 +351,19 @@
    "setup": "S",
    "opened": "2026-12-08",
    "weight": 0.051,
-   "value_usd": 680.25,
-   "ret": -0.0125,
-   "stop_dist": 0.0395,
+   "value_usd": 674.27,
+   "ret": -0.0212,
+   "stop_dist": 0.031,
    "stage": "initial"
   },
   {
    "ticker": "PINS",
    "setup": "A",
    "opened": "2026-12-08",
-   "weight": 0.045,
-   "value_usd": 592.76,
-   "ret": 0.0074,
-   "stop_dist": 0.0749,
+   "weight": 0.044,
+   "value_usd": 592.47,
+   "ret": 0.0069,
+   "stop_dist": 0.0744,
    "stage": "initial"
   },
   {
@@ -371,9 +371,9 @@
    "setup": "A",
    "opened": "2026-12-10",
    "weight": 0.061,
-   "value_usd": 808.0,
-   "ret": -0.024,
-   "stop_dist": 0.0223,
+   "value_usd": 809.45,
+   "ret": -0.0223,
+   "stop_dist": 0.024,
    "stage": "initial"
   },
   {
@@ -381,9 +381,9 @@
    "setup": "S",
    "opened": "2026-12-10",
    "weight": 0.046,
-   "value_usd": 606.75,
-   "ret": 0.0163,
-   "stop_dist": 0.0828,
+   "value_usd": 609.38,
+   "ret": 0.0207,
+   "stop_dist": 0.0868,
    "stage": "initial"
   },
   {
@@ -391,7 +391,7 @@
    "setup": "Gold",
    "opened": "",
    "weight": 0.358,
-   "value_usd": 4752.16,
+   "value_usd": 4763.22,
    "ret": null,
    "stop_dist": null,
    "stage": "idle cash"
