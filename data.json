@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T13:33:12-05:00",
+ "updated": "2026-12-11T14:33:58-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 13290.35,
+  "account_value": 13274.91,
   "principal": 15850.0,
-  "pnl_usd": -2559.65,
-  "cash": 360.23,
+  "pnl_usd": -2575.09,
+  "cash": 1301.83,
   "deposits": [
    {
     "date": "2026-10-01",
@@ -24,19 +24,19 @@
   "model": true
  },
  "market": {
-  "breadth50": 0.371,
+  "breadth50": 0.36,
   "spy_above_200": false,
   "size_today": 0.3,
   "gold_on": true
  },
  "stats": {
-  "total_return": -0.1531,
-  "spy_return": -0.0842,
-  "max_drawdown": -0.1517,
-  "win_rate": 0.146,
-  "closed_trades": 48,
-  "open_positions": 12,
-  "invested_pct": 0.973
+  "total_return": -0.1541,
+  "spy_return": -0.086,
+  "max_drawdown": -0.1525,
+  "win_rate": 0.143,
+  "closed_trades": 49,
+  "open_positions": 11,
+  "invested_pct": 0.902
  },
  "equity": [
   {
@@ -271,8 +271,8 @@
   },
   {
    "d": "2026-12-11",
-   "r": -0.1531,
-   "spy": -0.0842
+   "r": -0.1541,
+   "spy": -0.086
   }
  ],
  "positions": [
@@ -281,9 +281,9 @@
    "setup": "A",
    "opened": "2026-11-09",
    "weight": 0.128,
-   "value_usd": 1703.6,
-   "ret": -0.0293,
-   "stop_dist": 0.0567,
+   "value_usd": 1701.54,
+   "ret": -0.0304,
+   "stop_dist": 0.0556,
    "stage": "initial"
   },
   {
@@ -291,9 +291,9 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.042,
-   "value_usd": 555.22,
-   "ret": 0.1549,
-   "stop_dist": 0.1341,
+   "value_usd": 558.28,
+   "ret": 0.1612,
+   "stop_dist": 0.1389,
    "stage": "runner"
   },
   {
@@ -301,9 +301,9 @@
    "setup": "A",
    "opened": "2026-11-20",
    "weight": 0.046,
-   "value_usd": 609.72,
-   "ret": 0.0543,
-   "stop_dist": 0.0515,
+   "value_usd": 608.0,
+   "ret": 0.0513,
+   "stop_dist": 0.0488,
    "stage": "runner"
   },
   {
@@ -311,29 +311,19 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.032,
-   "value_usd": 427.42,
-   "ret": 0.1179,
-   "stop_dist": 0.1055,
+   "value_usd": 424.48,
+   "ret": 0.1102,
+   "stop_dist": 0.0993,
    "stage": "runner"
-  },
-  {
-   "ticker": "ZBIO",
-   "setup": "S",
-   "opened": "2026-11-23",
-   "weight": 0.071,
-   "value_usd": 948.4,
-   "ret": -0.0354,
-   "stop_dist": 0.0072,
-   "stage": "initial"
   },
   {
    "ticker": "OKE",
    "setup": "S",
    "opened": "2026-11-27",
    "weight": 0.046,
-   "value_usd": 615.68,
-   "ret": -0.0084,
-   "stop_dist": 0.0711,
+   "value_usd": 613.16,
+   "ret": -0.0125,
+   "stop_dist": 0.0673,
    "stage": "initial"
   },
   {
@@ -351,9 +341,9 @@
    "setup": "S",
    "opened": "2026-12-08",
    "weight": 0.05,
-   "value_usd": 665.2,
-   "ret": -0.0343,
-   "stop_dist": 0.0177,
+   "value_usd": 664.98,
+   "ret": -0.0347,
+   "stop_dist": 0.0174,
    "stage": "initial"
   },
   {
@@ -361,9 +351,9 @@
    "setup": "A",
    "opened": "2026-12-08",
    "weight": 0.045,
-   "value_usd": 593.19,
-   "ret": 0.0081,
-   "stop_dist": 0.0755,
+   "value_usd": 596.82,
+   "ret": 0.0143,
+   "stop_dist": 0.0811,
    "stage": "initial"
   },
   {
@@ -371,9 +361,9 @@
    "setup": "A",
    "opened": "2026-12-10",
    "weight": 0.061,
-   "value_usd": 807.55,
-   "ret": -0.0246,
-   "stop_dist": 0.0217,
+   "value_usd": 804.54,
+   "ret": -0.0282,
+   "stop_dist": 0.0181,
    "stage": "initial"
   },
   {
@@ -381,9 +371,9 @@
    "setup": "S",
    "opened": "2026-12-10",
    "weight": 0.046,
-   "value_usd": 610.49,
-   "ret": 0.0226,
-   "stop_dist": 0.0884,
+   "value_usd": 608.62,
+   "ret": 0.0195,
+   "stop_dist": 0.0856,
    "stage": "initial"
   },
   {
@@ -391,14 +381,14 @@
    "setup": "Gold",
    "opened": "",
    "weight": 0.359,
-   "value_usd": 4773.16,
+   "value_usd": 4772.18,
    "ret": null,
    "stop_dist": null,
    "stage": "idle cash"
   }
  ],
  "holdings": {
-  "cash": 360.23,
+  "cash": 1301.83,
   "units": 156.924239,
   "principal": 15850.0,
   "spy0": 774.77001953125,
@@ -407,7 +397,6 @@
    "VSTS": 34,
    "PCOR": 8,
    "AMLX": 14,
-   "ZBIO": 40,
    "OKE": 7,
    "GLD": 14,
    "STNG": 8,
@@ -421,7 +410,6 @@
    "VSTS": 14.14,
    "PCOR": 72.29,
    "AMLX": 27.31,
-   "ZBIO": 24.58,
    "OKE": 88.7,
    "STNG": 80.26,
    "MTN": 137.77,
@@ -1591,6 +1579,15 @@
    "value_usd": 597,
    "reason": "Shakeout reclaimed its range",
    "result": null
+  },
+  {
+   "time": "Dec 11 13:50",
+   "ticker": "ZBIO",
+   "action": "Sell",
+   "size": "7% of account",
+   "value_usd": 942,
+   "reason": "Stop hit",
+   "result": -0.0423
   }
  ],
  "lab": {
