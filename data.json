@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T09:38:06-05:00",
+ "updated": "2026-12-14T10:33:54-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 13322.94,
+  "account_value": 13305.75,
   "principal": 15850.0,
-  "pnl_usd": -2527.06,
+  "pnl_usd": -2544.25,
   "cash": 1809.5,
   "deposits": [
    {
@@ -24,14 +24,14 @@
   "model": true
  },
  "market": {
-  "breadth50": 0.353,
+  "breadth50": 0.355,
   "spy_above_200": false,
   "size_today": 0.3,
   "gold_on": true
  },
  "stats": {
-  "total_return": -0.151,
-  "spy_return": -0.084,
+  "total_return": -0.1521,
+  "spy_return": -0.0834,
   "max_drawdown": -0.1533,
   "win_rate": 0.157,
   "closed_trades": 51,
@@ -276,8 +276,8 @@
   },
   {
    "d": "2026-12-14",
-   "r": -0.151,
-   "spy": -0.084
+   "r": -0.1521,
+   "spy": -0.0834
   }
  ],
  "positions": [
@@ -286,19 +286,19 @@
    "setup": "A",
    "opened": "2026-11-09",
    "weight": 0.131,
-   "value_usd": 1747.44,
-   "ret": -0.0043,
-   "stop_dist": 0.0804,
+   "value_usd": 1741.27,
+   "ret": -0.0078,
+   "stop_dist": 0.0771,
    "stage": "initial"
   },
   {
    "ticker": "VSTS",
    "setup": "S",
    "opened": "2026-11-19",
-   "weight": 0.043,
-   "value_usd": 573.75,
-   "ret": 0.1934,
-   "stop_dist": 0.1621,
+   "weight": 0.042,
+   "value_usd": 559.98,
+   "ret": 0.1648,
+   "stop_dist": 0.1415,
    "stage": "runner"
   },
   {
@@ -306,9 +306,9 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.033,
-   "value_usd": 435.61,
-   "ret": 0.1393,
-   "stop_dist": 0.1223,
+   "value_usd": 434.91,
+   "ret": 0.1375,
+   "stop_dist": 0.1209,
    "stage": "runner"
   },
   {
@@ -316,19 +316,19 @@
    "setup": "S",
    "opened": "2026-12-07",
    "weight": 0.046,
-   "value_usd": 613.12,
-   "ret": -0.0451,
-   "stop_dist": 0.0149,
+   "value_usd": 607.04,
+   "ret": -0.0546,
+   "stop_dist": 0.005,
    "stage": "initial"
   },
   {
    "ticker": "MTN",
    "setup": "S",
    "opened": "2026-12-08",
-   "weight": 0.05,
-   "value_usd": 662.67,
-   "ret": -0.038,
-   "stop_dist": 0.014,
+   "weight": 0.049,
+   "value_usd": 654.9,
+   "ret": -0.0493,
+   "stop_dist": 0.0023,
    "stage": "initial"
   },
   {
@@ -336,9 +336,9 @@
    "setup": "A",
    "opened": "2026-12-08",
    "weight": 0.044,
-   "value_usd": 588.56,
-   "ret": 0.0002,
-   "stop_dist": 0.0682,
+   "value_usd": 585.22,
+   "ret": -0.0054,
+   "stop_dist": 0.0629,
    "stage": "initial"
   },
   {
@@ -346,9 +346,9 @@
    "setup": "A",
    "opened": "2026-12-10",
    "weight": 0.06,
-   "value_usd": 800.65,
-   "ret": -0.0329,
-   "stop_dist": 0.0133,
+   "value_usd": 802.05,
+   "ret": -0.0312,
+   "stop_dist": 0.015,
    "stage": "initial"
   },
   {
@@ -356,19 +356,19 @@
    "setup": "S",
    "opened": "2026-12-10",
    "weight": 0.046,
-   "value_usd": 610.73,
-   "ret": 0.023,
-   "stop_dist": 0.0888,
+   "value_usd": 607.12,
+   "ret": 0.017,
+   "stop_dist": 0.0834,
    "stage": "initial"
   },
   {
    "ticker": "CHKP",
    "setup": "A",
    "opened": "2026-12-11",
-   "weight": 0.064,
-   "value_usd": 858.95,
-   "ret": 0.002,
-   "stop_dist": 0.026,
+   "weight": 0.065,
+   "value_usd": 862.75,
+   "ret": 0.0064,
+   "stop_dist": 0.0303,
    "stage": "initial"
   },
   {
@@ -376,19 +376,19 @@
    "setup": "A",
    "opened": "2026-12-11",
    "weight": 0.064,
-   "value_usd": 851.75,
-   "ret": 0.0083,
-   "stop_dist": 0.0398,
+   "value_usd": 856.2,
+   "ret": 0.0136,
+   "stop_dist": 0.0448,
    "stage": "initial"
   },
   {
    "ticker": "ISRG",
    "setup": "S",
    "opened": "2026-12-11",
-   "weight": 0.061,
-   "value_usd": 814.88,
-   "ret": 0.0111,
-   "stop_dist": 0.0415,
+   "weight": 0.063,
+   "value_usd": 832.76,
+   "ret": 0.0333,
+   "stop_dist": 0.0621,
    "stage": "initial"
   },
   {
@@ -396,9 +396,9 @@
    "setup": "S",
    "opened": "2026-12-11",
    "weight": 0.07,
-   "value_usd": 928.41,
-   "ret": 0.0021,
-   "stop_dist": 0.0388,
+   "value_usd": 931.0,
+   "ret": 0.0049,
+   "stop_dist": 0.0414,
    "stage": "initial"
   },
   {
@@ -406,7 +406,7 @@
    "setup": "Gold",
    "opened": "",
    "weight": 0.152,
-   "value_usd": 2026.92,
+   "value_usd": 2021.04,
    "ret": null,
    "stop_dist": null,
    "stage": "idle cash"
@@ -1691,10 +1691,10 @@
     "name": "Morning re-scan",
     "tag": "Swing \u00b7 paper",
     "desc": "The live breakout setup, scanned again at 10:00 and bought then instead of at the close.",
-    "ret": -0.0964,
-    "trades": 34,
-    "win_rate": 0.118,
-    "open": 9,
+    "ret": -0.0948,
+    "trades": 35,
+    "win_rate": 0.143,
+    "open": 8,
     "curve": [
      {
       "d": "2026-10-02",
@@ -1875,6 +1875,10 @@
      {
       "d": "2026-12-11",
       "r": -0.0964
+     },
+     {
+      "d": "2026-12-14",
+      "r": -0.0948
      }
     ]
    },
@@ -1884,10 +1888,10 @@
     "tag": "Intraday \u00b7 paper",
     "desc": "Stocks gapping up on heavy volume, bought on a break of the first 5 minute high, flat by 15:50.",
     "ret": -0.1833,
-    "trades": 163,
-    "win_rate": 0.399,
+    "trades": 165,
+    "win_rate": 0.4,
     "open": 0,
-    "avg_spread": 0.00518,
+    "avg_spread": 0.00524,
     "curve": [
      {
       "d": "2026-10-02",
@@ -2075,6 +2079,10 @@
      },
      {
       "d": "2026-12-10",
+      "r": -0.1833
+     },
+     {
+      "d": "2026-12-11",
       "r": -0.1833
      }
     ]
