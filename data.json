@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T13:33:08-05:00",
+ "updated": "2026-12-14T14:33:35-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 13221.6,
+  "account_value": 13231.74,
   "principal": 15850.0,
-  "pnl_usd": -2628.4,
+  "pnl_usd": -2618.26,
   "cash": 3856.9,
   "deposits": [
    {
@@ -30,13 +30,13 @@
   "gold_on": true
  },
  "stats": {
-  "total_return": -0.1575,
-  "spy_return": -0.0933,
-  "max_drawdown": -0.1559,
+  "total_return": -0.1568,
+  "spy_return": -0.094,
+  "max_drawdown": -0.1552,
   "win_rate": 0.148,
   "closed_trades": 54,
   "open_positions": 10,
-  "invested_pct": 0.708
+  "invested_pct": 0.709
  },
  "equity": [
   {
@@ -276,8 +276,8 @@
   },
   {
    "d": "2026-12-14",
-   "r": -0.1575,
-   "spy": -0.0933
+   "r": -0.1568,
+   "spy": -0.094
   }
  ],
  "positions": [
@@ -286,9 +286,9 @@
    "setup": "A",
    "opened": "2026-11-09",
    "weight": 0.131,
-   "value_usd": 1730.99,
-   "ret": -0.0137,
-   "stop_dist": 0.0716,
+   "value_usd": 1739.9,
+   "ret": -0.0086,
+   "stop_dist": 0.0764,
    "stage": "initial"
   },
   {
@@ -296,9 +296,9 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.043,
-   "value_usd": 569.5,
-   "ret": 0.1846,
-   "stop_dist": 0.1558,
+   "value_usd": 574.26,
+   "ret": 0.1945,
+   "stop_dist": 0.1628,
    "stage": "runner"
   },
   {
@@ -306,9 +306,9 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.034,
-   "value_usd": 444.85,
-   "ret": 0.1635,
-   "stop_dist": 0.1405,
+   "value_usd": 447.51,
+   "ret": 0.1705,
+   "stop_dist": 0.1456,
    "stage": "runner"
   },
   {
@@ -316,9 +316,9 @@
    "setup": "A",
    "opened": "2026-12-08",
    "weight": 0.043,
-   "value_usd": 572.31,
-   "ret": -0.0274,
-   "stop_dist": 0.0418,
+   "value_usd": 572.67,
+   "ret": -0.0268,
+   "stop_dist": 0.0424,
    "stage": "initial"
   },
   {
@@ -326,9 +326,9 @@
    "setup": "S",
    "opened": "2026-12-10",
    "weight": 0.046,
-   "value_usd": 606.76,
-   "ret": 0.0163,
-   "stop_dist": 0.0828,
+   "value_usd": 603.38,
+   "ret": 0.0107,
+   "stop_dist": 0.0777,
    "stage": "initial"
   },
   {
@@ -336,19 +336,19 @@
    "setup": "A",
    "opened": "2026-12-11",
    "weight": 0.064,
-   "value_usd": 847.5,
-   "ret": -0.0114,
-   "stop_dist": 0.0128,
+   "value_usd": 846.4,
+   "ret": -0.0127,
+   "stop_dist": 0.0115,
    "stage": "initial"
   },
   {
    "ticker": "CVLT",
    "setup": "A",
    "opened": "2026-12-11",
-   "weight": 0.063,
-   "value_usd": 831.9,
-   "ret": -0.0152,
-   "stop_dist": 0.0169,
+   "weight": 0.062,
+   "value_usd": 823.19,
+   "ret": -0.0255,
+   "stop_dist": 0.0065,
    "stage": "initial"
   },
   {
@@ -356,9 +356,9 @@
    "setup": "S",
    "opened": "2026-12-11",
    "weight": 0.062,
-   "value_usd": 822.81,
-   "ret": 0.021,
-   "stop_dist": 0.0507,
+   "value_usd": 825.71,
+   "ret": 0.0246,
+   "stop_dist": 0.0541,
    "stage": "initial"
   },
   {
@@ -366,9 +366,9 @@
    "setup": "S",
    "opened": "2026-12-11",
    "weight": 0.07,
-   "value_usd": 922.85,
-   "ret": -0.0039,
-   "stop_dist": 0.033,
+   "value_usd": 929.43,
+   "ret": 0.0032,
+   "stop_dist": 0.0398,
    "stage": "initial"
   },
   {
@@ -376,7 +376,7 @@
    "setup": "Gold",
    "opened": "",
    "weight": 0.152,
-   "value_usd": 2015.23,
+   "value_usd": 2012.4,
    "ret": null,
    "stop_dist": null,
    "stage": "idle cash"
