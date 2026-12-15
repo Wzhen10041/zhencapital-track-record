@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T10:33:56-05:00",
+ "updated": "2026-12-15T11:33:21-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 13170.49,
+  "account_value": 13171.2,
   "principal": 15850.0,
-  "pnl_usd": -2679.51,
+  "pnl_usd": -2678.8,
   "cash": 1727.51,
   "deposits": [
    {
@@ -24,14 +24,14 @@
   "model": true
  },
  "market": {
-  "breadth50": 0.293,
+  "breadth50": 0.296,
   "spy_above_200": false,
   "size_today": 0.3,
   "gold_on": true
  },
  "stats": {
   "total_return": -0.1607,
-  "spy_return": -0.1027,
+  "spy_return": -0.1017,
   "max_drawdown": -0.1591,
   "win_rate": 0.14,
   "closed_trades": 57,
@@ -282,7 +282,7 @@
   {
    "d": "2026-12-15",
    "r": -0.1607,
-   "spy": -0.1027
+   "spy": -0.1017
   }
  ],
  "positions": [
@@ -291,9 +291,9 @@
    "setup": "A",
    "opened": "2026-11-09",
    "weight": 0.131,
-   "value_usd": 1724.69,
-   "ret": -0.0173,
-   "stop_dist": 0.0682,
+   "value_usd": 1724.83,
+   "ret": -0.0172,
+   "stop_dist": 0.0683,
    "stage": "initial"
   },
   {
@@ -301,9 +301,9 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.043,
-   "value_usd": 565.42,
-   "ret": 0.1761,
-   "stop_dist": 0.1497,
+   "value_usd": 564.57,
+   "ret": 0.1743,
+   "stop_dist": 0.1484,
    "stage": "runner"
   },
   {
@@ -311,19 +311,19 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.035,
-   "value_usd": 459.83,
-   "ret": 0.2027,
-   "stop_dist": 0.1685,
+   "value_usd": 462.84,
+   "ret": 0.2105,
+   "stop_dist": 0.1739,
    "stage": "runner"
   },
   {
    "ticker": "AGNC",
    "setup": "S",
    "opened": "2026-12-10",
-   "weight": 0.046,
-   "value_usd": 601.12,
-   "ret": 0.0069,
-   "stop_dist": 0.0742,
+   "weight": 0.045,
+   "value_usd": 597.38,
+   "ret": 0.0006,
+   "stop_dist": 0.0684,
    "stage": "initial"
   },
   {
@@ -331,19 +331,19 @@
    "setup": "S",
    "opened": "2026-12-11",
    "weight": 0.062,
-   "value_usd": 816.96,
-   "ret": 0.0137,
-   "stop_dist": 0.0439,
+   "value_usd": 814.86,
+   "ret": 0.0111,
+   "stop_dist": 0.0415,
    "stage": "initial"
   },
   {
    "ticker": "HLI",
    "setup": "S",
    "opened": "2026-12-11",
-   "weight": 0.069,
-   "value_usd": 905.66,
-   "ret": -0.0224,
-   "stop_dist": 0.0146,
+   "weight": 0.068,
+   "value_usd": 900.06,
+   "ret": -0.0285,
+   "stop_dist": 0.0085,
    "stage": "initial"
   },
   {
@@ -351,9 +351,9 @@
    "setup": "S",
    "opened": "2026-12-14",
    "weight": 0.05,
-   "value_usd": 655.44,
-   "ret": -0.0067,
-   "stop_dist": 0.0509,
+   "value_usd": 655.88,
+   "ret": -0.0061,
+   "stop_dist": 0.0515,
    "stage": "initial"
   },
   {
@@ -361,17 +361,17 @@
    "setup": "S",
    "opened": "2026-12-14",
    "weight": 0.075,
-   "value_usd": 988.43,
-   "ret": 0.003,
-   "stop_dist": 0.0226,
+   "value_usd": 983.58,
+   "ret": -0.002,
+   "stop_dist": 0.0178,
    "stage": "initial"
   },
   {
    "ticker": "GLD",
    "setup": "Gold",
    "opened": "",
-   "weight": 0.359,
-   "value_usd": 4725.42,
+   "weight": 0.36,
+   "value_usd": 4739.7,
    "ret": null,
    "stop_dist": null,
    "stage": "idle cash"
