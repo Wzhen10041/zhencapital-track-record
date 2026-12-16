@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-15T15:51:20-05:00",
+ "updated": "2026-12-16T09:39:55-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 13158.1,
+  "account_value": 13062.04,
   "principal": 15850.0,
-  "pnl_usd": -2691.9,
-  "cash": 441.68,
+  "pnl_usd": -2787.96,
+  "cash": 1333.97,
   "deposits": [
    {
     "date": "2026-10-01",
@@ -24,19 +24,19 @@
   "model": true
  },
  "market": {
-  "breadth50": 0.279,
+  "breadth50": 0.244,
   "spy_above_200": false,
   "size_today": 0.3,
   "gold_on": true
  },
  "stats": {
-  "total_return": -0.1615,
-  "spy_return": -0.1088,
-  "max_drawdown": -0.1599,
-  "win_rate": 0.14,
-  "closed_trades": 57,
-  "open_positions": 11,
-  "invested_pct": 0.966
+  "total_return": -0.1676,
+  "spy_return": -0.1081,
+  "max_drawdown": -0.166,
+  "win_rate": 0.138,
+  "closed_trades": 58,
+  "open_positions": 10,
+  "invested_pct": 0.898
  },
  "equity": [
   {
@@ -283,6 +283,11 @@
    "d": "2026-12-15",
    "r": -0.1615,
    "spy": -0.1088
+  },
+  {
+   "d": "2026-12-16",
+   "r": -0.1676,
+   "spy": -0.1081
   }
  ],
  "positions": [
@@ -291,9 +296,9 @@
    "setup": "A",
    "opened": "2026-11-09",
    "weight": 0.13,
-   "value_usd": 1712.5,
-   "ret": -0.0242,
-   "stop_dist": 0.0616,
+   "value_usd": 1694.69,
+   "ret": -0.0343,
+   "stop_dist": 0.0517,
    "stage": "initial"
   },
   {
@@ -301,9 +306,9 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.043,
-   "value_usd": 563.04,
-   "ret": 0.1711,
-   "stop_dist": 0.1461,
+   "value_usd": 560.32,
+   "ret": 0.1655,
+   "stop_dist": 0.142,
    "stage": "runner"
   },
   {
@@ -311,9 +316,9 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.036,
-   "value_usd": 470.26,
-   "ret": 0.23,
-   "stop_dist": 0.187,
+   "value_usd": 467.18,
+   "ret": 0.2219,
+   "stop_dist": 0.1816,
    "stage": "runner"
   },
   {
@@ -321,9 +326,9 @@
    "setup": "S",
    "opened": "2026-12-10",
    "weight": 0.045,
-   "value_usd": 591.91,
-   "ret": -0.0085,
-   "stop_dist": 0.0598,
+   "value_usd": 582.38,
+   "ret": -0.0245,
+   "stop_dist": 0.0444,
    "stage": "initial"
   },
   {
@@ -331,19 +336,9 @@
    "setup": "S",
    "opened": "2026-12-11",
    "weight": 0.061,
-   "value_usd": 807.7,
-   "ret": 0.0022,
-   "stop_dist": 0.033,
-   "stage": "initial"
-  },
-  {
-   "ticker": "HLI",
-   "setup": "S",
-   "opened": "2026-12-11",
-   "weight": 0.068,
-   "value_usd": 892.29,
-   "ret": -0.0369,
-   "stop_dist": -0.0002,
+   "value_usd": 800.47,
+   "ret": -0.0067,
+   "stop_dist": 0.0242,
    "stage": "initial"
   },
   {
@@ -351,9 +346,9 @@
    "setup": "S",
    "opened": "2026-12-14",
    "weight": 0.05,
-   "value_usd": 652.38,
-   "ret": -0.0114,
-   "stop_dist": 0.0464,
+   "value_usd": 648.36,
+   "ret": -0.0175,
+   "stop_dist": 0.0405,
    "stage": "initial"
   },
   {
@@ -361,9 +356,9 @@
    "setup": "S",
    "opened": "2026-12-14",
    "weight": 0.075,
-   "value_usd": 987.64,
-   "ret": 0.0022,
-   "stop_dist": 0.0218,
+   "value_usd": 984.06,
+   "ret": -0.0015,
+   "stop_dist": 0.0182,
    "stage": "initial"
   },
   {
@@ -371,34 +366,34 @@
    "setup": "S",
    "opened": "2026-12-15",
    "weight": 0.074,
-   "value_usd": 977.57,
-   "ret": -0.0016,
-   "stop_dist": 0.0255,
+   "value_usd": 964.37,
+   "ret": -0.0151,
+   "stop_dist": 0.0122,
    "stage": "initial"
   },
   {
    "ticker": "BCRX",
    "setup": "S",
    "opened": "2026-12-15",
-   "weight": 0.075,
-   "value_usd": 985.32,
-   "ret": -0.0007,
-   "stop_dist": 0.038,
+   "weight": 0.079,
+   "value_usd": 1027.48,
+   "ret": 0.0421,
+   "stop_dist": 0.0774,
    "stage": "initial"
   },
   {
    "ticker": "GLD",
    "setup": "Gold",
    "opened": "",
-   "weight": 0.31,
-   "value_usd": 4075.8,
+   "weight": 0.306,
+   "value_usd": 3998.76,
    "ret": null,
    "stop_dist": null,
    "stage": "idle cash"
   }
  ],
  "holdings": {
-  "cash": 441.68,
+  "cash": 1333.97,
   "units": 156.924239,
   "principal": 15850.0,
   "spy0": 774.77001953125,
@@ -409,7 +404,6 @@
    "GLD": 12,
    "AGNC": 75,
    "ISRG": 2,
-   "HLI": 7,
    "BCPC": 4,
    "PTY": 97,
    "CIGI": 11,
@@ -421,7 +415,6 @@
    "AMLX": 27.31,
    "AGNC": 7.96,
    "ISRG": 402.95,
-   "HLI": 132.35,
    "BCPC": 164.97,
    "PTY": 10.16,
    "CIGI": 89.01,
@@ -1769,6 +1762,15 @@
    "value_usd": 986,
    "reason": "Shakeout reclaimed its range",
    "result": null
+  },
+  {
+   "time": "Dec 15 15:55",
+   "ticker": "HLI",
+   "action": "Sell",
+   "size": "7% of account",
+   "value_usd": 892,
+   "reason": "Stop hit",
+   "result": -0.0369
   }
  ],
  "lab": {
@@ -1980,11 +1982,11 @@
     "name": "Opening range breakout",
     "tag": "Intraday \u00b7 paper",
     "desc": "Stocks gapping up on heavy volume, bought on a break of the first 5 minute high, flat by 15:50.",
-    "ret": -0.1904,
-    "trades": 169,
-    "win_rate": 0.396,
+    "ret": -0.2043,
+    "trades": 172,
+    "win_rate": 0.39,
     "open": 0,
-    "avg_spread": 0.00532,
+    "avg_spread": 0.00536,
     "curve": [
      {
       "d": "2026-10-02",
@@ -2181,6 +2183,10 @@
      {
       "d": "2026-12-14",
       "r": -0.1904
+     },
+     {
+      "d": "2026-12-15",
+      "r": -0.2043
      }
     ]
    }
