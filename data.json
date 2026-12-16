@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T09:39:55-05:00",
+ "updated": "2026-12-16T10:34:08-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 13062.04,
+  "account_value": 13033.47,
   "principal": 15850.0,
-  "pnl_usd": -2787.96,
+  "pnl_usd": -2816.53,
   "cash": 1333.97,
   "deposits": [
    {
@@ -24,15 +24,15 @@
   "model": true
  },
  "market": {
-  "breadth50": 0.244,
+  "breadth50": 0.237,
   "spy_above_200": false,
   "size_today": 0.3,
   "gold_on": true
  },
  "stats": {
-  "total_return": -0.1676,
-  "spy_return": -0.1081,
-  "max_drawdown": -0.166,
+  "total_return": -0.1694,
+  "spy_return": -0.1084,
+  "max_drawdown": -0.1678,
   "win_rate": 0.138,
   "closed_trades": 58,
   "open_positions": 10,
@@ -286,8 +286,8 @@
   },
   {
    "d": "2026-12-16",
-   "r": -0.1676,
-   "spy": -0.1081
+   "r": -0.1694,
+   "spy": -0.1084
   }
  ],
  "positions": [
@@ -295,10 +295,10 @@
    "ticker": "ADMA",
    "setup": "A",
    "opened": "2026-11-09",
-   "weight": 0.13,
-   "value_usd": 1694.69,
-   "ret": -0.0343,
-   "stop_dist": 0.0517,
+   "weight": 0.131,
+   "value_usd": 1706.34,
+   "ret": -0.0277,
+   "stop_dist": 0.0582,
    "stage": "initial"
   },
   {
@@ -306,9 +306,9 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.043,
-   "value_usd": 560.32,
-   "ret": 0.1655,
-   "stop_dist": 0.142,
+   "value_usd": 554.54,
+   "ret": 0.1535,
+   "stop_dist": 0.133,
    "stage": "runner"
   },
   {
@@ -316,9 +316,9 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.036,
-   "value_usd": 467.18,
-   "ret": 0.2219,
-   "stop_dist": 0.1816,
+   "value_usd": 465.22,
+   "ret": 0.2168,
+   "stop_dist": 0.1782,
    "stage": "runner"
   },
   {
@@ -326,19 +326,19 @@
    "setup": "S",
    "opened": "2026-12-10",
    "weight": 0.045,
-   "value_usd": 582.38,
-   "ret": -0.0245,
-   "stop_dist": 0.0444,
+   "value_usd": 580.88,
+   "ret": -0.027,
+   "stop_dist": 0.042,
    "stage": "initial"
   },
   {
    "ticker": "ISRG",
    "setup": "S",
    "opened": "2026-12-11",
-   "weight": 0.061,
-   "value_usd": 800.47,
-   "ret": -0.0067,
-   "stop_dist": 0.0242,
+   "weight": 0.062,
+   "value_usd": 807.32,
+   "ret": 0.0018,
+   "stop_dist": 0.0325,
    "stage": "initial"
   },
   {
@@ -346,9 +346,9 @@
    "setup": "S",
    "opened": "2026-12-14",
    "weight": 0.05,
-   "value_usd": 648.36,
-   "ret": -0.0175,
-   "stop_dist": 0.0405,
+   "value_usd": 650.72,
+   "ret": -0.0139,
+   "stop_dist": 0.044,
    "stage": "initial"
   },
   {
@@ -356,9 +356,9 @@
    "setup": "S",
    "opened": "2026-12-14",
    "weight": 0.075,
-   "value_usd": 984.06,
-   "ret": -0.0015,
-   "stop_dist": 0.0182,
+   "value_usd": 978.73,
+   "ret": -0.0069,
+   "stop_dist": 0.0129,
    "stage": "initial"
   },
   {
@@ -366,19 +366,19 @@
    "setup": "S",
    "opened": "2026-12-15",
    "weight": 0.074,
-   "value_usd": 964.37,
-   "ret": -0.0151,
-   "stop_dist": 0.0122,
+   "value_usd": 964.04,
+   "ret": -0.0154,
+   "stop_dist": 0.0119,
    "stage": "initial"
   },
   {
    "ticker": "BCRX",
    "setup": "S",
    "opened": "2026-12-15",
-   "weight": 0.079,
-   "value_usd": 1027.48,
-   "ret": 0.0421,
-   "stop_dist": 0.0774,
+   "weight": 0.077,
+   "value_usd": 1000.28,
+   "ret": 0.0145,
+   "stop_dist": 0.0523,
    "stage": "initial"
   },
   {
@@ -386,7 +386,7 @@
    "setup": "Gold",
    "opened": "",
    "weight": 0.306,
-   "value_usd": 3998.76,
+   "value_usd": 3991.44,
    "ret": null,
    "stop_dist": null,
    "stage": "idle cash"
@@ -1782,10 +1782,10 @@
     "name": "Morning re-scan",
     "tag": "Swing \u00b7 paper",
     "desc": "The live breakout setup, scanned again at 10:00 and bought then instead of at the close.",
-    "ret": -0.1105,
-    "trades": 36,
-    "win_rate": 0.139,
-    "open": 7,
+    "ret": -0.1241,
+    "trades": 39,
+    "win_rate": 0.154,
+    "open": 6,
     "curve": [
      {
       "d": "2026-10-02",
@@ -1974,6 +1974,10 @@
      {
       "d": "2026-12-15",
       "r": -0.1105
+     },
+     {
+      "d": "2026-12-16",
+      "r": -0.1241
      }
     ]
    },
