@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T14:33:02-05:00",
+ "updated": "2026-12-23T15:50:58-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 13350.22,
+  "account_value": 13381.92,
   "principal": 15850.0,
-  "pnl_usd": -2499.78,
+  "pnl_usd": -2468.08,
   "cash": 411.71,
   "deposits": [
    {
@@ -24,14 +24,14 @@
   "model": true
  },
  "market": {
-  "breadth50": 0.402,
+  "breadth50": 0.403,
   "spy_above_200": false,
   "size_today": 0.3,
   "gold_on": true
  },
  "stats": {
-  "total_return": -0.1493,
-  "spy_return": -0.0544,
+  "total_return": -0.1472,
+  "spy_return": -0.0533,
   "max_drawdown": -0.1599,
   "win_rate": 0.136,
   "closed_trades": 59,
@@ -301,8 +301,8 @@
   },
   {
    "d": "2026-12-23",
-   "r": -0.1493,
-   "spy": -0.0544
+   "r": -0.1472,
+   "spy": -0.0533
   }
  ],
  "positions": [
@@ -310,10 +310,10 @@
    "ticker": "ADMA",
    "setup": "A",
    "opened": "2026-11-09",
-   "weight": 0.137,
-   "value_usd": 1826.21,
-   "ret": 0.0406,
-   "stop_dist": 0.12,
+   "weight": 0.138,
+   "value_usd": 1846.08,
+   "ret": 0.0519,
+   "stop_dist": 0.1295,
    "stage": "initial"
   },
   {
@@ -321,9 +321,9 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.043,
-   "value_usd": 571.03,
-   "ret": 0.1878,
-   "stop_dist": 0.1581,
+   "value_usd": 569.5,
+   "ret": 0.1846,
+   "stop_dist": 0.1558,
    "stage": "runner"
   },
   {
@@ -331,9 +331,9 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.034,
-   "value_usd": 457.38,
-   "ret": 0.1963,
-   "stop_dist": 0.1641,
+   "value_usd": 456.78,
+   "ret": 0.1947,
+   "stop_dist": 0.163,
    "stage": "runner"
   },
   {
@@ -341,9 +341,9 @@
    "setup": "S",
    "opened": "2026-12-10",
    "weight": 0.046,
-   "value_usd": 609.38,
-   "ret": 0.0207,
-   "stop_dist": 0.0868,
+   "value_usd": 609.0,
+   "ret": 0.0201,
+   "stop_dist": 0.0862,
    "stage": "initial"
   },
   {
@@ -351,9 +351,9 @@
    "setup": "S",
    "opened": "2026-12-11",
    "weight": 0.065,
-   "value_usd": 871.22,
-   "ret": 0.0811,
-   "stop_dist": 0.1035,
+   "value_usd": 872.32,
+   "ret": 0.0824,
+   "stop_dist": 0.1046,
    "stage": "initial"
   },
   {
@@ -361,9 +361,9 @@
    "setup": "S",
    "opened": "2026-12-14",
    "weight": 0.048,
-   "value_usd": 642.28,
-   "ret": -0.0267,
-   "stop_dist": 0.0315,
+   "value_usd": 644.0,
+   "ret": -0.0241,
+   "stop_dist": 0.034,
    "stage": "initial"
   },
   {
@@ -371,9 +371,9 @@
    "setup": "S",
    "opened": "2026-12-14",
    "weight": 0.075,
-   "value_usd": 998.76,
-   "ret": 0.0134,
-   "stop_dist": 0.0327,
+   "value_usd": 999.51,
+   "ret": 0.0142,
+   "stop_dist": 0.0334,
    "stage": "initial"
   },
   {
@@ -381,9 +381,9 @@
    "setup": "S",
    "opened": "2026-12-15",
    "weight": 0.078,
-   "value_usd": 1034.99,
-   "ret": 0.0571,
-   "stop_dist": 0.0796,
+   "value_usd": 1038.07,
+   "ret": 0.0602,
+   "stop_dist": 0.0823,
    "stage": "initial"
   },
   {
@@ -391,9 +391,9 @@
    "setup": "S",
    "opened": "2026-12-17",
    "weight": 0.068,
-   "value_usd": 906.96,
-   "ret": -0.0079,
-   "stop_dist": 0.0345,
+   "value_usd": 904.2,
+   "ret": -0.0109,
+   "stop_dist": 0.0316,
    "stage": "initial"
   },
   {
@@ -401,9 +401,9 @@
    "setup": "S",
    "opened": "2026-12-17",
    "weight": 0.054,
-   "value_usd": 724.62,
-   "ret": 0.0277,
-   "stop_dist": 0.0807,
+   "value_usd": 726.96,
+   "ret": 0.031,
+   "stop_dist": 0.0837,
    "stage": "initial"
   },
   {
@@ -411,9 +411,9 @@
    "setup": "S",
    "opened": "2026-12-17",
    "weight": 0.073,
-   "value_usd": 970.9,
-   "ret": -0.004,
-   "stop_dist": 0.0135,
+   "value_usd": 970.6,
+   "ret": -0.0043,
+   "stop_dist": 0.0132,
    "stage": "initial"
   },
   {
@@ -421,9 +421,9 @@
    "setup": "S",
    "opened": "2026-12-17",
    "weight": 0.076,
-   "value_usd": 1013.31,
-   "ret": 0.0425,
-   "stop_dist": 0.0791,
+   "value_usd": 1015.56,
+   "ret": 0.0448,
+   "stop_dist": 0.0812,
    "stage": "initial"
   },
   {
@@ -431,7 +431,7 @@
    "setup": "Gold",
    "opened": "",
    "weight": 0.173,
-   "value_usd": 2311.47,
+   "value_usd": 2317.63,
    "ret": null,
    "stop_dist": null,
    "stage": "idle cash"
