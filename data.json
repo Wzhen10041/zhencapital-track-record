@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T09:38:37-05:00",
+ "updated": "2026-12-24T10:33:10-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 13459.6,
+  "account_value": 13462.69,
   "principal": 15850.0,
-  "pnl_usd": -2390.4,
+  "pnl_usd": -2387.31,
   "cash": 411.71,
   "deposits": [
    {
@@ -24,14 +24,14 @@
   "model": true
  },
  "market": {
-  "breadth50": 0.419,
+  "breadth50": 0.435,
   "spy_above_200": true,
   "size_today": 1.0,
   "gold_on": false
  },
  "stats": {
-  "total_return": -0.1423,
-  "spy_return": -0.0477,
+  "total_return": -0.1421,
+  "spy_return": -0.0452,
   "max_drawdown": -0.1599,
   "win_rate": 0.136,
   "closed_trades": 59,
@@ -306,8 +306,8 @@
   },
   {
    "d": "2026-12-24",
-   "r": -0.1423,
-   "spy": -0.0477
+   "r": -0.1421,
+   "spy": -0.0452
   }
  ],
  "positions": [
@@ -315,10 +315,10 @@
    "ticker": "ADMA",
    "setup": "A",
    "opened": "2026-11-09",
-   "weight": 0.139,
-   "value_usd": 1867.31,
-   "ret": 0.064,
-   "stop_dist": 0.1394,
+   "weight": 0.138,
+   "value_usd": 1859.09,
+   "ret": 0.0593,
+   "stop_dist": 0.1356,
    "stage": "initial"
   },
   {
@@ -326,9 +326,9 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.042,
-   "value_usd": 563.72,
-   "ret": 0.1726,
-   "stop_dist": 0.1472,
+   "value_usd": 571.2,
+   "ret": 0.1881,
+   "stop_dist": 0.1583,
    "stage": "runner"
   },
   {
@@ -336,19 +336,19 @@
    "setup": "S",
    "opened": "2026-11-23",
    "weight": 0.034,
-   "value_usd": 461.23,
-   "ret": 0.2063,
-   "stop_dist": 0.171,
+   "value_usd": 462.84,
+   "ret": 0.2105,
+   "stop_dist": 0.1739,
    "stage": "runner"
   },
   {
    "ticker": "AGNC",
    "setup": "S",
    "opened": "2026-12-10",
-   "weight": 0.045,
-   "value_usd": 611.62,
-   "ret": 0.0245,
-   "stop_dist": 0.0901,
+   "weight": 0.046,
+   "value_usd": 612.75,
+   "ret": 0.0264,
+   "stop_dist": 0.0918,
    "stage": "initial"
   },
   {
@@ -356,9 +356,9 @@
    "setup": "S",
    "opened": "2026-12-11",
    "weight": 0.065,
-   "value_usd": 876.03,
-   "ret": 0.087,
-   "stop_dist": 0.1084,
+   "value_usd": 875.51,
+   "ret": 0.0864,
+   "stop_dist": 0.1079,
    "stage": "initial"
   },
   {
@@ -366,19 +366,19 @@
    "setup": "S",
    "opened": "2026-12-14",
    "weight": 0.048,
-   "value_usd": 645.36,
-   "ret": -0.022,
-   "stop_dist": 0.0361,
+   "value_usd": 646.0,
+   "ret": -0.021,
+   "stop_dist": 0.037,
    "stage": "initial"
   },
   {
    "ticker": "PTY",
    "setup": "S",
    "opened": "2026-12-14",
-   "weight": 0.074,
-   "value_usd": 1001.04,
-   "ret": 0.0157,
-   "stop_dist": 0.0349,
+   "weight": 0.075,
+   "value_usd": 1005.4,
+   "ret": 0.0202,
+   "stop_dist": 0.0391,
    "stage": "initial"
   },
   {
@@ -386,19 +386,19 @@
    "setup": "S",
    "opened": "2026-12-15",
    "weight": 0.077,
-   "value_usd": 1041.04,
-   "ret": 0.0633,
-   "stop_dist": 0.085,
+   "value_usd": 1036.75,
+   "ret": 0.0589,
+   "stop_dist": 0.0812,
    "stage": "initial"
   },
   {
    "ticker": "SPSC",
    "setup": "S",
    "opened": "2026-12-17",
-   "weight": 0.069,
-   "value_usd": 922.2,
-   "ret": 0.0088,
-   "stop_dist": 0.0505,
+   "weight": 0.068,
+   "value_usd": 915.84,
+   "ret": 0.0018,
+   "stop_dist": 0.0439,
    "stage": "initial"
   },
   {
@@ -406,9 +406,9 @@
    "setup": "S",
    "opened": "2026-12-17",
    "weight": 0.054,
-   "value_usd": 729.56,
-   "ret": 0.0347,
-   "stop_dist": 0.087,
+   "value_usd": 726.95,
+   "ret": 0.031,
+   "stop_dist": 0.0837,
    "stage": "initial"
   },
   {
@@ -416,19 +416,19 @@
    "setup": "S",
    "opened": "2026-12-17",
    "weight": 0.072,
-   "value_usd": 971.6,
-   "ret": -0.0033,
-   "stop_dist": 0.0142,
+   "value_usd": 973.5,
+   "ret": -0.0013,
+   "stop_dist": 0.0161,
    "stage": "initial"
   },
   {
    "ticker": "PYPL",
    "setup": "S",
    "opened": "2026-12-17",
-   "weight": 0.076,
-   "value_usd": 1027.26,
-   "ret": 0.0569,
-   "stop_dist": 0.0916,
+   "weight": 0.077,
+   "value_usd": 1032.57,
+   "ret": 0.0623,
+   "stop_dist": 0.0963,
    "stage": "initial"
   },
   {
@@ -436,7 +436,7 @@
    "setup": "Gold",
    "opened": "",
    "weight": 0.173,
-   "value_usd": 2329.91,
+   "value_usd": 2332.58,
    "ret": null,
    "stop_dist": null,
    "stage": "idle cash"
@@ -2312,6 +2312,10 @@
      },
      {
       "d": "2026-12-16",
+      "r": -0.2016
+     },
+     {
+      "d": "2026-12-22",
       "r": -0.2016
      }
     ]
