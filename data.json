@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T09:38:38-05:00",
+ "updated": "2026-12-30T10:33:06-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 13307.68,
+  "account_value": 13243.35,
   "principal": 15850.0,
-  "pnl_usd": -2542.32,
+  "pnl_usd": -2606.65,
   "cash": 883.65,
   "deposits": [
    {
@@ -24,19 +24,19 @@
   "model": true
  },
  "market": {
-  "breadth50": 0.408,
+  "breadth50": 0.383,
   "spy_above_200": false,
   "size_today": 0.3,
   "gold_on": true
  },
  "stats": {
-  "total_return": -0.152,
-  "spy_return": -0.0499,
+  "total_return": -0.1561,
+  "spy_return": -0.0517,
   "max_drawdown": -0.1599,
   "win_rate": 0.161,
   "closed_trades": 62,
   "open_positions": 11,
-  "invested_pct": 0.934
+  "invested_pct": 0.933
  },
  "equity": [
   {
@@ -316,8 +316,8 @@
   },
   {
    "d": "2026-12-30",
-   "r": -0.152,
-   "spy": -0.0499
+   "r": -0.1561,
+   "spy": -0.0517
   }
  ],
  "positions": [
@@ -326,9 +326,9 @@
    "setup": "A",
    "opened": "2026-11-09",
    "weight": 0.139,
-   "value_usd": 1852.24,
-   "ret": 0.0554,
-   "stop_dist": 0.1324,
+   "value_usd": 1835.8,
+   "ret": 0.0461,
+   "stop_dist": 0.1246,
    "stage": "initial"
   },
   {
@@ -336,9 +336,9 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.043,
-   "value_usd": 567.63,
-   "ret": 0.1807,
-   "stop_dist": 0.153,
+   "value_usd": 569.5,
+   "ret": 0.1846,
+   "stop_dist": 0.1558,
    "stage": "runner"
   },
   {
@@ -346,9 +346,9 @@
    "setup": "S",
    "opened": "2026-12-11",
    "weight": 0.065,
-   "value_usd": 865.76,
-   "ret": 0.0743,
-   "stop_dist": 0.0978,
+   "value_usd": 863.08,
+   "ret": 0.071,
+   "stop_dist": 0.095,
    "stage": "initial"
   },
   {
@@ -356,19 +356,19 @@
    "setup": "S",
    "opened": "2026-12-14",
    "weight": 0.075,
-   "value_usd": 999.58,
-   "ret": 0.0143,
-   "stop_dist": 0.0335,
+   "value_usd": 994.74,
+   "ret": 0.0094,
+   "stop_dist": 0.0288,
    "stage": "initial"
   },
   {
    "ticker": "CIGI",
    "setup": "S",
    "opened": "2026-12-15",
-   "weight": 0.079,
-   "value_usd": 1045.77,
-   "ret": 0.0681,
-   "stop_dist": 0.0891,
+   "weight": 0.078,
+   "value_usd": 1032.46,
+   "ret": 0.0545,
+   "stop_dist": 0.0773,
    "stage": "initial"
   },
   {
@@ -376,9 +376,9 @@
    "setup": "S",
    "opened": "2026-12-17",
    "weight": 0.069,
-   "value_usd": 913.44,
-   "ret": -0.0008,
-   "stop_dist": 0.0414,
+   "value_usd": 911.4,
+   "ret": -0.003,
+   "stop_dist": 0.0392,
    "stage": "initial"
   },
   {
@@ -386,9 +386,9 @@
    "setup": "S",
    "opened": "2026-12-17",
    "weight": 0.055,
-   "value_usd": 734.03,
-   "ret": 0.041,
-   "stop_dist": 0.0925,
+   "value_usd": 729.04,
+   "ret": 0.0339,
+   "stop_dist": 0.0863,
    "stage": "initial"
   },
   {
@@ -396,9 +396,9 @@
    "setup": "S",
    "opened": "2026-12-17",
    "weight": 0.073,
-   "value_usd": 969.4,
-   "ret": -0.0055,
-   "stop_dist": 0.012,
+   "value_usd": 966.4,
+   "ret": -0.0086,
+   "stop_dist": 0.0089,
    "stage": "initial"
   },
   {
@@ -406,9 +406,9 @@
    "setup": "S",
    "opened": "2026-12-17",
    "weight": 0.076,
-   "value_usd": 1016.66,
-   "ret": 0.0459,
-   "stop_dist": 0.0822,
+   "value_usd": 1012.77,
+   "ret": 0.0419,
+   "stop_dist": 0.0786,
    "stage": "initial"
   },
   {
@@ -416,9 +416,9 @@
    "setup": "S",
    "opened": "2026-12-28",
    "weight": 0.191,
-   "value_usd": 2539.32,
-   "ret": -0.024,
-   "stop_dist": 0.0102,
+   "value_usd": 2534.88,
+   "ret": -0.0257,
+   "stop_dist": 0.0084,
    "stage": "initial"
   },
   {
@@ -426,9 +426,9 @@
    "setup": "S",
    "opened": "2026-12-29",
    "weight": 0.069,
-   "value_usd": 920.2,
-   "ret": 0.0046,
-   "stop_dist": 0.03,
+   "value_usd": 909.64,
+   "ret": -0.0069,
+   "stop_dist": 0.0188,
    "stage": "initial"
   }
  ],
@@ -2157,11 +2157,11 @@
     "name": "Opening range breakout",
     "tag": "Intraday \u00b7 paper",
     "desc": "Stocks gapping up on heavy volume, bought on a break of the first 5 minute high, flat by 15:50.",
-    "ret": -0.2076,
-    "trades": 177,
-    "win_rate": 0.384,
+    "ret": -0.2155,
+    "trades": 178,
+    "win_rate": 0.382,
     "open": 0,
-    "avg_spread": 0.00536,
+    "avg_spread": 0.00532,
     "curve": [
      {
       "d": "2026-10-02",
@@ -2378,6 +2378,10 @@
      {
       "d": "2026-12-28",
       "r": -0.2076
+     },
+     {
+      "d": "2026-12-29",
+      "r": -0.2155
      }
     ]
    }
