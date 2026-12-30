@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-30T11:33:00-05:00",
+ "updated": "2026-12-30T12:33:06-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 13192.94,
+  "account_value": 13167.69,
   "principal": 15850.0,
-  "pnl_usd": -2657.06,
-  "cash": 883.65,
+  "pnl_usd": -2682.31,
+  "cash": 3397.17,
   "deposits": [
    {
     "date": "2026-10-01",
@@ -24,19 +24,19 @@
   "model": true
  },
  "market": {
-  "breadth50": 0.359,
+  "breadth50": 0.35,
   "spy_above_200": false,
   "size_today": 0.3,
   "gold_on": true
  },
  "stats": {
-  "total_return": -0.1593,
-  "spy_return": -0.0554,
+  "total_return": -0.1609,
+  "spy_return": -0.0557,
   "max_drawdown": -0.1599,
-  "win_rate": 0.161,
-  "closed_trades": 62,
-  "open_positions": 11,
-  "invested_pct": 0.933
+  "win_rate": 0.159,
+  "closed_trades": 63,
+  "open_positions": 10,
+  "invested_pct": 0.742
  },
  "equity": [
   {
@@ -316,8 +316,8 @@
   },
   {
    "d": "2026-12-30",
-   "r": -0.1593,
-   "spy": -0.0554
+   "r": -0.1609,
+   "spy": -0.0557
   }
  ],
  "positions": [
@@ -325,20 +325,20 @@
    "ticker": "ADMA",
    "setup": "A",
    "opened": "2026-11-09",
-   "weight": 0.139,
-   "value_usd": 1828.27,
-   "ret": 0.0418,
-   "stop_dist": 0.121,
+   "weight": 0.138,
+   "value_usd": 1820.05,
+   "ret": 0.0371,
+   "stop_dist": 0.117,
    "stage": "initial"
   },
   {
    "ticker": "VSTS",
    "setup": "S",
    "opened": "2026-11-19",
-   "weight": 0.043,
-   "value_usd": 563.04,
-   "ret": 0.1711,
-   "stop_dist": 0.1461,
+   "weight": 0.042,
+   "value_usd": 558.96,
+   "ret": 0.1627,
+   "stop_dist": 0.1399,
    "stage": "runner"
   },
   {
@@ -346,9 +346,9 @@
    "setup": "S",
    "opened": "2026-12-11",
    "weight": 0.065,
-   "value_usd": 861.73,
-   "ret": 0.0693,
-   "stop_dist": 0.0936,
+   "value_usd": 859.86,
+   "ret": 0.067,
+   "stop_dist": 0.0916,
    "stage": "initial"
   },
   {
@@ -356,9 +356,9 @@
    "setup": "S",
    "opened": "2026-12-14",
    "weight": 0.075,
-   "value_usd": 991.82,
-   "ret": 0.0064,
-   "stop_dist": 0.0259,
+   "value_usd": 991.96,
+   "ret": 0.0065,
+   "stop_dist": 0.0261,
    "stage": "initial"
   },
   {
@@ -366,9 +366,9 @@
    "setup": "S",
    "opened": "2026-12-15",
    "weight": 0.078,
-   "value_usd": 1027.73,
-   "ret": 0.0497,
-   "stop_dist": 0.0731,
+   "value_usd": 1026.52,
+   "ret": 0.0484,
+   "stop_dist": 0.072,
    "stage": "initial"
   },
   {
@@ -376,9 +376,9 @@
    "setup": "S",
    "opened": "2026-12-17",
    "weight": 0.069,
-   "value_usd": 906.0,
-   "ret": -0.0089,
-   "stop_dist": 0.0335,
+   "value_usd": 907.11,
+   "ret": -0.0077,
+   "stop_dist": 0.0347,
    "stage": "initial"
   },
   {
@@ -386,9 +386,9 @@
    "setup": "S",
    "opened": "2026-12-17",
    "weight": 0.055,
-   "value_usd": 729.82,
-   "ret": 0.035,
-   "stop_dist": 0.0873,
+   "value_usd": 726.96,
+   "ret": 0.031,
+   "stop_dist": 0.0837,
    "stage": "initial"
   },
   {
@@ -396,9 +396,9 @@
    "setup": "S",
    "opened": "2026-12-17",
    "weight": 0.073,
-   "value_usd": 965.6,
-   "ret": -0.0094,
-   "stop_dist": 0.0081,
+   "value_usd": 966.1,
+   "ret": -0.0089,
+   "stop_dist": 0.0086,
    "stage": "initial"
   },
   {
@@ -406,19 +406,9 @@
    "setup": "S",
    "opened": "2026-12-17",
    "weight": 0.076,
-   "value_usd": 1008.36,
-   "ret": 0.0374,
-   "stop_dist": 0.0746,
-   "stage": "initial"
-  },
-  {
-   "ticker": "HAS",
-   "setup": "S",
-   "opened": "2026-12-28",
-   "weight": 0.191,
-   "value_usd": 2518.8,
-   "ret": -0.0319,
-   "stop_dist": 0.0021,
+   "value_usd": 1006.56,
+   "ret": 0.0356,
+   "stop_dist": 0.073,
    "stage": "initial"
   },
   {
@@ -426,14 +416,14 @@
    "setup": "S",
    "opened": "2026-12-29",
    "weight": 0.069,
-   "value_usd": 908.12,
-   "ret": -0.0086,
-   "stop_dist": 0.0171,
+   "value_usd": 906.44,
+   "ret": -0.0104,
+   "stop_dist": 0.0153,
    "stage": "initial"
   }
  ],
  "holdings": {
-  "cash": 883.65,
+  "cash": 3397.17,
   "units": 156.924239,
   "principal": 15850.0,
   "spy0": 774.77001953125,
@@ -447,7 +437,6 @@
    "AVTR": 52,
    "QGEN": 20,
    "PYPL": 18,
-   "HAS": 24,
    "INCY": 8
   },
   "entries": {
@@ -460,7 +449,6 @@
    "AVTR": 13.56,
    "QGEN": 48.74,
    "PYPL": 54.0,
-   "HAS": 108.41,
    "INCY": 114.5
   }
  },
@@ -1922,6 +1910,15 @@
    "value_usd": 916,
    "reason": "Shakeout reclaimed its range",
    "result": null
+  },
+  {
+   "time": "Dec 30 11:50",
+   "ticker": "HAS",
+   "action": "Sell",
+   "size": "19% of account",
+   "value_usd": 2514,
+   "reason": "Stop hit",
+   "result": -0.0339
   }
  ],
  "lab": {
