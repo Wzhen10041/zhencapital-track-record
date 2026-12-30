@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T10:33:06-05:00",
+ "updated": "2026-12-30T11:33:00-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 13243.35,
+  "account_value": 13192.94,
   "principal": 15850.0,
-  "pnl_usd": -2606.65,
+  "pnl_usd": -2657.06,
   "cash": 883.65,
   "deposits": [
    {
@@ -24,14 +24,14 @@
   "model": true
  },
  "market": {
-  "breadth50": 0.383,
+  "breadth50": 0.359,
   "spy_above_200": false,
   "size_today": 0.3,
   "gold_on": true
  },
  "stats": {
-  "total_return": -0.1561,
-  "spy_return": -0.0517,
+  "total_return": -0.1593,
+  "spy_return": -0.0554,
   "max_drawdown": -0.1599,
   "win_rate": 0.161,
   "closed_trades": 62,
@@ -316,8 +316,8 @@
   },
   {
    "d": "2026-12-30",
-   "r": -0.1561,
-   "spy": -0.0517
+   "r": -0.1593,
+   "spy": -0.0554
   }
  ],
  "positions": [
@@ -326,9 +326,9 @@
    "setup": "A",
    "opened": "2026-11-09",
    "weight": 0.139,
-   "value_usd": 1835.8,
-   "ret": 0.0461,
-   "stop_dist": 0.1246,
+   "value_usd": 1828.27,
+   "ret": 0.0418,
+   "stop_dist": 0.121,
    "stage": "initial"
   },
   {
@@ -336,9 +336,9 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.043,
-   "value_usd": 569.5,
-   "ret": 0.1846,
-   "stop_dist": 0.1558,
+   "value_usd": 563.04,
+   "ret": 0.1711,
+   "stop_dist": 0.1461,
    "stage": "runner"
   },
   {
@@ -346,9 +346,9 @@
    "setup": "S",
    "opened": "2026-12-11",
    "weight": 0.065,
-   "value_usd": 863.08,
-   "ret": 0.071,
-   "stop_dist": 0.095,
+   "value_usd": 861.73,
+   "ret": 0.0693,
+   "stop_dist": 0.0936,
    "stage": "initial"
   },
   {
@@ -356,9 +356,9 @@
    "setup": "S",
    "opened": "2026-12-14",
    "weight": 0.075,
-   "value_usd": 994.74,
-   "ret": 0.0094,
-   "stop_dist": 0.0288,
+   "value_usd": 991.82,
+   "ret": 0.0064,
+   "stop_dist": 0.0259,
    "stage": "initial"
   },
   {
@@ -366,9 +366,9 @@
    "setup": "S",
    "opened": "2026-12-15",
    "weight": 0.078,
-   "value_usd": 1032.46,
-   "ret": 0.0545,
-   "stop_dist": 0.0773,
+   "value_usd": 1027.73,
+   "ret": 0.0497,
+   "stop_dist": 0.0731,
    "stage": "initial"
   },
   {
@@ -376,9 +376,9 @@
    "setup": "S",
    "opened": "2026-12-17",
    "weight": 0.069,
-   "value_usd": 911.4,
-   "ret": -0.003,
-   "stop_dist": 0.0392,
+   "value_usd": 906.0,
+   "ret": -0.0089,
+   "stop_dist": 0.0335,
    "stage": "initial"
   },
   {
@@ -386,9 +386,9 @@
    "setup": "S",
    "opened": "2026-12-17",
    "weight": 0.055,
-   "value_usd": 729.04,
-   "ret": 0.0339,
-   "stop_dist": 0.0863,
+   "value_usd": 729.82,
+   "ret": 0.035,
+   "stop_dist": 0.0873,
    "stage": "initial"
   },
   {
@@ -396,9 +396,9 @@
    "setup": "S",
    "opened": "2026-12-17",
    "weight": 0.073,
-   "value_usd": 966.4,
-   "ret": -0.0086,
-   "stop_dist": 0.0089,
+   "value_usd": 965.6,
+   "ret": -0.0094,
+   "stop_dist": 0.0081,
    "stage": "initial"
   },
   {
@@ -406,9 +406,9 @@
    "setup": "S",
    "opened": "2026-12-17",
    "weight": 0.076,
-   "value_usd": 1012.77,
-   "ret": 0.0419,
-   "stop_dist": 0.0786,
+   "value_usd": 1008.36,
+   "ret": 0.0374,
+   "stop_dist": 0.0746,
    "stage": "initial"
   },
   {
@@ -416,9 +416,9 @@
    "setup": "S",
    "opened": "2026-12-28",
    "weight": 0.191,
-   "value_usd": 2534.88,
-   "ret": -0.0257,
-   "stop_dist": 0.0084,
+   "value_usd": 2518.8,
+   "ret": -0.0319,
+   "stop_dist": 0.0021,
    "stage": "initial"
   },
   {
@@ -426,9 +426,9 @@
    "setup": "S",
    "opened": "2026-12-29",
    "weight": 0.069,
-   "value_usd": 909.64,
-   "ret": -0.0069,
-   "stop_dist": 0.0188,
+   "value_usd": 908.12,
+   "ret": -0.0086,
+   "stop_dist": 0.0171,
    "stage": "initial"
   }
  ],
@@ -1933,7 +1933,7 @@
     "name": "Morning re-scan",
     "tag": "Swing \u00b7 paper",
     "desc": "The live breakout setup, scanned again at 10:00 and bought then instead of at the close.",
-    "ret": -0.1129,
+    "ret": -0.1092,
     "trades": 41,
     "win_rate": 0.146,
     "open": 5,
@@ -2149,6 +2149,10 @@
      {
       "d": "2026-12-29",
       "r": -0.1129
+     },
+     {
+      "d": "2026-12-30",
+      "r": -0.1092
      }
     ]
    },
