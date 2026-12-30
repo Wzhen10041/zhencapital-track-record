@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T13:33:00-05:00",
+ "updated": "2026-12-30T14:33:50-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 13157.76,
+  "account_value": 13131.55,
   "principal": 15850.0,
-  "pnl_usd": -2692.24,
+  "pnl_usd": -2718.45,
   "cash": 3397.17,
   "deposits": [
    {
@@ -24,19 +24,19 @@
   "model": true
  },
  "market": {
-  "breadth50": 0.345,
+  "breadth50": 0.337,
   "spy_above_200": false,
   "size_today": 0.3,
   "gold_on": true
  },
  "stats": {
-  "total_return": -0.1615,
-  "spy_return": -0.0576,
-  "max_drawdown": -0.1599,
+  "total_return": -0.1632,
+  "spy_return": -0.061,
+  "max_drawdown": -0.1616,
   "win_rate": 0.159,
   "closed_trades": 63,
   "open_positions": 10,
-  "invested_pct": 0.742
+  "invested_pct": 0.741
  },
  "equity": [
   {
@@ -316,8 +316,8 @@
   },
   {
    "d": "2026-12-30",
-   "r": -0.1615,
-   "spy": -0.0576
+   "r": -0.1632,
+   "spy": -0.061
   }
  ],
  "positions": [
@@ -326,9 +326,9 @@
    "setup": "A",
    "opened": "2026-11-09",
    "weight": 0.138,
-   "value_usd": 1822.1,
-   "ret": 0.0383,
-   "stop_dist": 0.118,
+   "value_usd": 1811.83,
+   "ret": 0.0324,
+   "stop_dist": 0.113,
    "stage": "initial"
   },
   {
@@ -336,9 +336,9 @@
    "setup": "S",
    "opened": "2026-11-19",
    "weight": 0.042,
-   "value_usd": 556.41,
-   "ret": 0.1574,
-   "stop_dist": 0.136,
+   "value_usd": 556.24,
+   "ret": 0.157,
+   "stop_dist": 0.1357,
    "stage": "runner"
   },
   {
@@ -346,9 +346,9 @@
    "setup": "S",
    "opened": "2026-12-11",
    "weight": 0.065,
-   "value_usd": 859.46,
-   "ret": 0.0665,
-   "stop_dist": 0.0912,
+   "value_usd": 853.46,
+   "ret": 0.059,
+   "stop_dist": 0.0848,
    "stage": "initial"
   },
   {
@@ -356,9 +356,9 @@
    "setup": "S",
    "opened": "2026-12-14",
    "weight": 0.075,
-   "value_usd": 990.37,
-   "ret": 0.0049,
-   "stop_dist": 0.0245,
+   "value_usd": 988.24,
+   "ret": 0.0028,
+   "stop_dist": 0.0224,
    "stage": "initial"
   },
   {
@@ -366,9 +366,9 @@
    "setup": "S",
    "opened": "2026-12-15",
    "weight": 0.078,
-   "value_usd": 1028.39,
-   "ret": 0.0503,
-   "stop_dist": 0.0737,
+   "value_usd": 1026.96,
+   "ret": 0.0489,
+   "stop_dist": 0.0724,
    "stage": "initial"
   },
   {
@@ -376,9 +376,9 @@
    "setup": "S",
    "opened": "2026-12-17",
    "weight": 0.069,
-   "value_usd": 904.8,
-   "ret": -0.0102,
-   "stop_dist": 0.0322,
+   "value_usd": 906.0,
+   "ret": -0.0089,
+   "stop_dist": 0.0335,
    "stage": "initial"
   },
   {
@@ -386,19 +386,19 @@
    "setup": "S",
    "opened": "2026-12-17",
    "weight": 0.055,
-   "value_usd": 724.1,
-   "ret": 0.0269,
-   "stop_dist": 0.0801,
+   "value_usd": 722.54,
+   "ret": 0.0247,
+   "stop_dist": 0.0781,
    "stage": "initial"
   },
   {
    "ticker": "QGEN",
    "setup": "S",
    "opened": "2026-12-17",
-   "weight": 0.073,
-   "value_usd": 965.3,
-   "ret": -0.0097,
-   "stop_dist": 0.0078,
+   "weight": 0.074,
+   "value_usd": 965.4,
+   "ret": -0.0096,
+   "stop_dist": 0.0079,
    "stage": "initial"
   },
   {
@@ -406,9 +406,9 @@
    "setup": "S",
    "opened": "2026-12-17",
    "weight": 0.076,
-   "value_usd": 1004.22,
-   "ret": 0.0331,
-   "stop_dist": 0.0708,
+   "value_usd": 998.28,
+   "ret": 0.027,
+   "stop_dist": 0.0653,
    "stage": "initial"
   },
   {
