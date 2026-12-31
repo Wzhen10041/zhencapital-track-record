@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T10:33:13-05:00",
+ "updated": "2026-12-31T11:33:35-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 13072.27,
+  "account_value": 13019.58,
   "principal": 15850.0,
-  "pnl_usd": -2777.73,
+  "pnl_usd": -2830.42,
   "cash": 1523.07,
   "deposits": [
    {
@@ -24,15 +24,15 @@
   "model": true
  },
  "market": {
-  "breadth50": 0.312,
+  "breadth50": 0.292,
   "spy_above_200": false,
   "size_today": 0.3,
   "gold_on": true
  },
  "stats": {
-  "total_return": -0.167,
-  "spy_return": -0.0644,
-  "max_drawdown": -0.1654,
+  "total_return": -0.1703,
+  "spy_return": -0.0686,
+  "max_drawdown": -0.1687,
   "win_rate": 0.169,
   "closed_trades": 65,
   "open_positions": 11,
@@ -321,8 +321,8 @@
   },
   {
    "d": "2026-12-31",
-   "r": -0.167,
-   "spy": -0.0644
+   "r": -0.1703,
+   "spy": -0.0686
   }
  ],
  "positions": [
@@ -330,10 +330,10 @@
    "ticker": "ADMA",
    "setup": "A",
    "opened": "2026-11-09",
-   "weight": 0.139,
-   "value_usd": 1817.99,
-   "ret": 0.0359,
-   "stop_dist": 0.1161,
+   "weight": 0.138,
+   "value_usd": 1795.38,
+   "ret": 0.023,
+   "stop_dist": 0.1049,
    "stage": "initial"
   },
   {
@@ -341,9 +341,9 @@
    "setup": "S",
    "opened": "2026-12-11",
    "weight": 0.066,
-   "value_usd": 858.99,
-   "ret": 0.0659,
-   "stop_dist": 0.0907,
+   "value_usd": 853.45,
+   "ret": 0.059,
+   "stop_dist": 0.0848,
    "stage": "initial"
   },
   {
@@ -351,9 +351,9 @@
    "setup": "S",
    "opened": "2026-12-14",
    "weight": 0.076,
-   "value_usd": 987.95,
-   "ret": 0.0025,
-   "stop_dist": 0.0221,
+   "value_usd": 984.06,
+   "ret": -0.0015,
+   "stop_dist": 0.0182,
    "stage": "initial"
   },
   {
@@ -361,9 +361,9 @@
    "setup": "S",
    "opened": "2026-12-15",
    "weight": 0.078,
-   "value_usd": 1018.54,
-   "ret": 0.0403,
-   "stop_dist": 0.0647,
+   "value_usd": 1014.53,
+   "ret": 0.0362,
+   "stop_dist": 0.061,
    "stage": "initial"
   },
   {
@@ -371,9 +371,9 @@
    "setup": "S",
    "opened": "2026-12-17",
    "weight": 0.069,
-   "value_usd": 900.12,
-   "ret": -0.0154,
-   "stop_dist": 0.0272,
+   "value_usd": 894.48,
+   "ret": -0.0215,
+   "stop_dist": 0.0211,
    "stage": "initial"
   },
   {
@@ -381,9 +381,9 @@
    "setup": "S",
    "opened": "2026-12-17",
    "weight": 0.055,
-   "value_usd": 718.12,
-   "ret": 0.0184,
-   "stop_dist": 0.0724,
+   "value_usd": 717.86,
+   "ret": 0.0181,
+   "stop_dist": 0.0721,
    "stage": "initial"
   },
   {
@@ -391,9 +391,9 @@
    "setup": "S",
    "opened": "2026-12-17",
    "weight": 0.074,
-   "value_usd": 962.9,
-   "ret": -0.0122,
-   "stop_dist": 0.0053,
+   "value_usd": 963.4,
+   "ret": -0.0117,
+   "stop_dist": 0.0058,
    "stage": "initial"
   },
   {
@@ -401,9 +401,9 @@
    "setup": "S",
    "opened": "2026-12-17",
    "weight": 0.075,
-   "value_usd": 984.6,
-   "ret": 0.013,
-   "stop_dist": 0.0523,
+   "value_usd": 978.57,
+   "ret": 0.0068,
+   "stop_dist": 0.0464,
    "stage": "initial"
   },
   {
@@ -411,9 +411,9 @@
    "setup": "S",
    "opened": "2026-12-29",
    "weight": 0.069,
-   "value_usd": 901.96,
-   "ret": -0.0153,
-   "stop_dist": 0.0104,
+   "value_usd": 899.04,
+   "ret": -0.0185,
+   "stop_dist": 0.0072,
    "stage": "initial"
   },
   {
@@ -421,17 +421,17 @@
    "setup": "S",
    "opened": "2026-12-30",
    "weight": 0.058,
-   "value_usd": 758.28,
-   "ret": -0.0277,
-   "stop_dist": 0.0218,
+   "value_usd": 756.6,
+   "ret": -0.0299,
+   "stop_dist": 0.0197,
    "stage": "initial"
   },
   {
    "ticker": "GLD",
    "setup": "Gold",
    "opened": "",
-   "weight": 0.125,
-   "value_usd": 1639.75,
+   "weight": 0.126,
+   "value_usd": 1639.12,
    "ret": null,
    "stop_dist": null,
    "stage": "idle cash"
@@ -1991,7 +1991,7 @@
     "name": "Morning re-scan",
     "tag": "Swing \u00b7 paper",
     "desc": "The live breakout setup, scanned again at 10:00 and bought then instead of at the close.",
-    "ret": -0.1092,
+    "ret": -0.1208,
     "trades": 41,
     "win_rate": 0.146,
     "open": 5,
@@ -2211,6 +2211,10 @@
      {
       "d": "2026-12-30",
       "r": -0.1092
+     },
+     {
+      "d": "2026-12-31",
+      "r": -0.1208
      }
     ]
    },
