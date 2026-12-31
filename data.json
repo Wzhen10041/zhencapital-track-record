@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-31T09:38:31-05:00",
+ "updated": "2026-12-31T10:33:13-05:00",
  "status": "model",
  "inception": "2026-10-05",
  "capital": {
-  "account_value": 13114.6,
+  "account_value": 13072.27,
   "principal": 15850.0,
-  "pnl_usd": -2735.4,
-  "cash": 957.4,
+  "pnl_usd": -2777.73,
+  "cash": 1523.07,
   "deposits": [
    {
     "date": "2026-10-01",
@@ -24,19 +24,19 @@
   "model": true
  },
  "market": {
-  "breadth50": 0.324,
+  "breadth50": 0.312,
   "spy_above_200": false,
   "size_today": 0.3,
   "gold_on": true
  },
  "stats": {
-  "total_return": -0.1643,
-  "spy_return": -0.0627,
-  "max_drawdown": -0.1627,
-  "win_rate": 0.172,
-  "closed_trades": 64,
-  "open_positions": 12,
-  "invested_pct": 0.927
+  "total_return": -0.167,
+  "spy_return": -0.0644,
+  "max_drawdown": -0.1654,
+  "win_rate": 0.169,
+  "closed_trades": 65,
+  "open_positions": 11,
+  "invested_pct": 0.883
  },
  "equity": [
   {
@@ -321,8 +321,8 @@
   },
   {
    "d": "2026-12-31",
-   "r": -0.1643,
-   "spy": -0.0627
+   "r": -0.167,
+   "spy": -0.0644
   }
  ],
  "positions": [
@@ -331,29 +331,29 @@
    "setup": "A",
    "opened": "2026-11-09",
    "weight": 0.139,
-   "value_usd": 1817.31,
-   "ret": 0.0355,
-   "stop_dist": 0.1157,
+   "value_usd": 1817.99,
+   "ret": 0.0359,
+   "stop_dist": 0.1161,
    "stage": "initial"
   },
   {
    "ticker": "ISRG",
    "setup": "S",
    "opened": "2026-12-11",
-   "weight": 0.065,
-   "value_usd": 854.1,
-   "ret": 0.0598,
-   "stop_dist": 0.0855,
+   "weight": 0.066,
+   "value_usd": 858.99,
+   "ret": 0.0659,
+   "stop_dist": 0.0907,
    "stage": "initial"
   },
   {
    "ticker": "PTY",
    "setup": "S",
    "opened": "2026-12-14",
-   "weight": 0.075,
-   "value_usd": 986.98,
-   "ret": 0.0015,
-   "stop_dist": 0.0211,
+   "weight": 0.076,
+   "value_usd": 987.95,
+   "ret": 0.0025,
+   "stop_dist": 0.0221,
    "stage": "initial"
   },
   {
@@ -361,9 +361,9 @@
    "setup": "S",
    "opened": "2026-12-15",
    "weight": 0.078,
-   "value_usd": 1023.22,
-   "ret": 0.0451,
-   "stop_dist": 0.069,
+   "value_usd": 1018.54,
+   "ret": 0.0403,
+   "stop_dist": 0.0647,
    "stage": "initial"
   },
   {
@@ -381,9 +381,9 @@
    "setup": "S",
    "opened": "2026-12-17",
    "weight": 0.055,
-   "value_usd": 722.29,
-   "ret": 0.0244,
-   "stop_dist": 0.0778,
+   "value_usd": 718.12,
+   "ret": 0.0184,
+   "stop_dist": 0.0724,
    "stage": "initial"
   },
   {
@@ -391,19 +391,19 @@
    "setup": "S",
    "opened": "2026-12-17",
    "weight": 0.074,
-   "value_usd": 964.8,
-   "ret": -0.0103,
-   "stop_dist": 0.0073,
+   "value_usd": 962.9,
+   "ret": -0.0122,
+   "stop_dist": 0.0053,
    "stage": "initial"
   },
   {
    "ticker": "PYPL",
    "setup": "S",
    "opened": "2026-12-17",
-   "weight": 0.076,
-   "value_usd": 994.41,
-   "ret": 0.0231,
-   "stop_dist": 0.0616,
+   "weight": 0.075,
+   "value_usd": 984.6,
+   "ret": 0.013,
+   "stop_dist": 0.0523,
    "stage": "initial"
   },
   {
@@ -411,29 +411,19 @@
    "setup": "S",
    "opened": "2026-12-29",
    "weight": 0.069,
-   "value_usd": 902.32,
-   "ret": -0.0149,
-   "stop_dist": 0.0108,
+   "value_usd": 901.96,
+   "ret": -0.0153,
+   "stop_dist": 0.0104,
    "stage": "initial"
   },
   {
    "ticker": "CALM",
    "setup": "S",
    "opened": "2026-12-30",
-   "weight": 0.059,
-   "value_usd": 767.4,
-   "ret": -0.016,
-   "stop_dist": 0.0335,
-   "stage": "initial"
-  },
-  {
-   "ticker": "ALGT",
-   "setup": "S",
-   "opened": "2026-12-30",
-   "weight": 0.044,
-   "value_usd": 583.31,
-   "ret": -0.0319,
-   "stop_dist": 0.0302,
+   "weight": 0.058,
+   "value_usd": 758.28,
+   "ret": -0.0277,
+   "stop_dist": 0.0218,
    "stage": "initial"
   },
   {
@@ -441,14 +431,14 @@
    "setup": "Gold",
    "opened": "",
    "weight": 0.125,
-   "value_usd": 1640.95,
+   "value_usd": 1639.75,
    "ret": null,
    "stop_dist": null,
    "stage": "idle cash"
   }
  ],
  "holdings": {
-  "cash": 957.4,
+  "cash": 1523.07,
   "units": 156.924239,
   "principal": 15850.0,
   "spy0": 774.77001953125,
@@ -463,8 +453,7 @@
    "PYPL": 18,
    "INCY": 8,
    "GLD": 5,
-   "CALM": 12,
-   "ALGT": 7
+   "CALM": 12
   },
   "entries": {
    "ADMA": 12.81,
@@ -476,8 +465,7 @@
    "QGEN": 48.74,
    "PYPL": 54.0,
    "INCY": 114.5,
-   "CALM": 64.99,
-   "ALGT": 86.08
+   "CALM": 64.99
   }
  },
  "trades": [
@@ -1983,6 +1971,15 @@
    "value_usd": 603,
    "reason": "Shakeout reclaimed its range",
    "result": null
+  },
+  {
+   "time": "Dec 31 09:50",
+   "ticker": "ALGT",
+   "action": "Sell",
+   "size": "4% of account",
+   "value_usd": 566,
+   "reason": "Stop hit",
+   "result": -0.0612
   }
  ],
  "lab": {
@@ -2222,11 +2219,11 @@
     "name": "Opening range breakout",
     "tag": "Intraday \u00b7 paper",
     "desc": "Stocks gapping up on heavy volume, bought on a break of the first 5 minute high, flat by 15:50.",
-    "ret": -0.2155,
-    "trades": 178,
-    "win_rate": 0.382,
+    "ret": -0.2089,
+    "trades": 180,
+    "win_rate": 0.383,
     "open": 0,
-    "avg_spread": 0.00532,
+    "avg_spread": 0.00531,
     "curve": [
      {
       "d": "2026-10-02",
@@ -2447,6 +2444,10 @@
      {
       "d": "2026-12-29",
       "r": -0.2155
+     },
+     {
+      "d": "2026-12-30",
+      "r": -0.2089
      }
     ]
    }
